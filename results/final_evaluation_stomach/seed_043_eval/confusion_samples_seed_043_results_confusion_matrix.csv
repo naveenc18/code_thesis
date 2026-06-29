@@ -1,0 +1,7 @@
+,stomach_cancer,stomach_inflammation,stomach_normal,stomach_polyp,stomach_ulcer,stomach_varices
+stomach_cancer,12,0,0,2,4,0
+stomach_inflammation,0,39,2,3,5,0
+stomach_normal,0,0,2398,3,0,0
+stomach_polyp,0,1,6,38,3,3
+stomach_ulcer,2,5,1,1,32,1
+stomach_varices,0,0,0,0,0,16

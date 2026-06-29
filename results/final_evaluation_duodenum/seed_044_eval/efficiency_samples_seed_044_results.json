@@ -1,0 +1,78 @@
+{
+  "parameters": {
+    "total_parameters": 21666819,
+    "trainable_parameters": 21666819,
+    "frozen_parameters": 0,
+    "formatted": {
+      "total": "82.65 MB",
+      "trainable": "82.65 MB"
+    }
+  },
+  "flops": {
+    "total_flops": 2174308620288,
+    "formatted": "2.174 TFLOPs"
+  },
+  "inference_performance": {
+    "batch_size": 1,
+    "latency_ms_mean": 4.279,
+    "latency_ms_std": 0.154,
+    "throughput_imgs_per_sec": 233.7
+  },
+  "memory": {
+    "model_weights_bytes": 86667276,
+    "peak_memory_bytes": 148361216,
+    "formatted": {
+      "model_weights": "82.65 MB",
+      "peak_memory": "141.49 MB"
+    }
+  },
+  "deployment_analysis": {
+    "gpu_memory": {
+      "T4": {
+        "fits": true,
+        "peak_memory_gb": 0.15,
+        "gpu_vram_gb": 16.0,
+        "memory_margin_gb": 15.85
+      },
+      "RTX_2080": {
+        "fits": true,
+        "peak_memory_gb": 0.15,
+        "gpu_vram_gb": 11.0,
+        "memory_margin_gb": 10.85
+      },
+      "RTX_4000": {
+        "fits": true,
+        "peak_memory_gb": 0.15,
+        "gpu_vram_gb": 24.0,
+        "memory_margin_gb": 23.85
+      }
+    },
+    "latency": {
+      "latency_ms": 4.28,
+      "real_time_requirement_ms": 500.0,
+      "meets_real_time": true,
+      "speedup_needed": 1.0
+    },
+    "throughput": {
+      "throughput_imgs_per_sec": 233.7,
+      "batch_size": 1,
+      "imgs_per_minute": 14023.0,
+      "meets_clinical_requirement": true
+    },
+    "model_size": {
+      "model_size_mb": 86.7,
+      "convenient_deployment": true,
+      "recommendation": "Easily portable"
+    },
+    "overall": {
+      "feasibility_score": 1.0,
+      "deployment_ready": true,
+      "recommendations": [
+        "\u2713 Fits on standard clinical GPU workstations",
+        "\u2713 Real-time inference capable",
+        "\u2713 Sufficient throughput for clinical workflows",
+        "\u2713 Model easily deployable to workstations"
+      ]
+    }
+  }
+}

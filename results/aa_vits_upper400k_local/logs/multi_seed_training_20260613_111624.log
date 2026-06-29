@@ -1,0 +1,83 @@
+2026-06-13 11:16:24,735 - __main__ - INFO - 
+====================================================================================================
+2026-06-13 11:16:24,735 - __main__ - INFO -                                    MULTI-SEED TRAINING FRAMEWORK                                    
+2026-06-13 11:16:24,736 - __main__ - INFO - ====================================================================================================
+
+2026-06-13 11:16:24,750 - __main__ - INFO - Loaded training config from: configs/train/thesis_vits_upper400k.yaml
+2026-06-13 11:16:24,750 - __main__ - INFO - Model: vit_small_patch16_224
+2026-06-13 11:16:24,750 - __main__ - INFO - Epochs: 100
+2026-06-13 11:16:24,750 - __main__ - INFO - Batch size: 64
+
+2026-06-13 11:16:24,750 - __main__ - INFO - Training with 3 seeds: [42, 43, 44]
+2026-06-13 11:16:24,750 - __main__ - INFO - Evaluation split: test
+2026-06-13 11:16:24,750 - __main__ - INFO - Explainability: enabled (10 samples/seed)
+2026-06-13 11:16:24,750 - __main__ - INFO - Eval timeout per seed: 7200s
+
+2026-06-13 11:16:24,750 - __main__ - INFO - 
+====================================================================================================
+2026-06-13 11:16:24,750 - __main__ - INFO -                                          PHASE 1: TRAINING                                          
+2026-06-13 11:16:24,750 - __main__ - INFO - ====================================================================================================
+
+2026-06-13 11:16:24,757 - __main__ - INFO - 
+================================================================================
+2026-06-13 11:16:24,757 - __main__ - INFO - Running TRAINING with seed 042 on device cuda:0
+2026-06-13 11:16:24,757 - __main__ - INFO - Output directory: output/train/vits_upper400k_local/seed_042
+2026-06-13 11:16:24,757 - __main__ - INFO - Config file: ./results/vits_upper400k_local/seed_042_training/train_seed_42.yaml
+2026-06-13 11:16:24,757 - __main__ - INFO - Command: /autofs/stud/chandraiah/code_thesis/thesis_model_training_pipeline/.env/bin/python3 train.py --config ./results/vits_upper400k_local/seed_042_training/train_seed_42.yaml --device cuda:0
+2026-06-13 11:16:24,757 - __main__ - INFO - ================================================================================
+
+2026-06-13 14:14:43,195 - __main__ - INFO - ✓ Training succeeded for seed 042
+2026-06-13 14:14:43,199 - __main__ - INFO -   Best checkpoint: output/train/vits_upper400k_local/seed_042/20260613-111706-vit_small_patch16_224-224/model_best.pth.tar
+2026-06-13 14:14:43,207 - __main__ - INFO - 
+================================================================================
+2026-06-13 14:14:43,207 - __main__ - INFO - Running TRAINING with seed 043 on device cuda:0
+2026-06-13 14:14:43,207 - __main__ - INFO - Output directory: output/train/vits_upper400k_local/seed_043
+2026-06-13 14:14:43,207 - __main__ - INFO - Config file: ./results/vits_upper400k_local/seed_043_training/train_seed_43.yaml
+2026-06-13 14:14:43,207 - __main__ - INFO - Command: /autofs/stud/chandraiah/code_thesis/thesis_model_training_pipeline/.env/bin/python3 train.py --config ./results/vits_upper400k_local/seed_043_training/train_seed_43.yaml --device cuda:0
+2026-06-13 14:14:43,207 - __main__ - INFO - ================================================================================
+
+2026-06-13 17:07:20,099 - __main__ - INFO - ✓ Training succeeded for seed 043
+2026-06-13 17:07:20,104 - __main__ - INFO -   Best checkpoint: output/train/vits_upper400k_local/seed_043/20260613-141458-vit_small_patch16_224-224/model_best.pth.tar
+2026-06-13 17:07:20,112 - __main__ - INFO - 
+================================================================================
+2026-06-13 17:07:20,112 - __main__ - INFO - Running TRAINING with seed 044 on device cuda:0
+2026-06-13 17:07:20,112 - __main__ - INFO - Output directory: output/train/vits_upper400k_local/seed_044
+2026-06-13 17:07:20,112 - __main__ - INFO - Config file: ./results/vits_upper400k_local/seed_044_training/train_seed_44.yaml
+2026-06-13 17:07:20,112 - __main__ - INFO - Command: /autofs/stud/chandraiah/code_thesis/thesis_model_training_pipeline/.env/bin/python3 train.py --config ./results/vits_upper400k_local/seed_044_training/train_seed_44.yaml --device cuda:0
+2026-06-13 17:07:20,112 - __main__ - INFO - ================================================================================
+
+2026-06-13 19:59:47,288 - __main__ - INFO - ✓ Training succeeded for seed 044
+2026-06-13 19:59:47,292 - __main__ - INFO -   Best checkpoint: output/train/vits_upper400k_local/seed_044/20260613-170736-vit_small_patch16_224-224/model_best.pth.tar
+2026-06-13 19:59:47,293 - __main__ - INFO - 
+====================================================================================================
+2026-06-13 19:59:47,293 - __main__ - INFO - TRAINING PHASE COMPLETE: 3/3 successful
+2026-06-13 19:59:47,293 - __main__ - INFO - ====================================================================================================
+
+2026-06-13 19:59:47,293 - __main__ - INFO - 
+====================================================================================================
+2026-06-13 19:59:47,293 - __main__ - INFO -                                         PHASE 2: EVALUATION                                         
+2026-06-13 19:59:47,293 - __main__ - INFO - ====================================================================================================
+
+2026-06-13 19:59:47,293 - __main__ - INFO - 
+================================================================================
+2026-06-13 19:59:47,293 - __main__ - INFO - Running EVALUATION on all trained checkpoints
+2026-06-13 19:59:47,293 - __main__ - INFO - ================================================================================
+
+2026-06-13 19:59:47,300 - __main__ - INFO - 
+Validating seed 042: output/train/vits_upper400k_local/seed_042/20260613-111706-vit_small_patch16_224-224/model_best.pth.tar
+2026-06-13 20:00:55,165 - __main__ - INFO - ✓ Validation succeeded for seed 042
+2026-06-13 20:00:55,166 - __main__ - INFO - 
+Validating seed 043: output/train/vits_upper400k_local/seed_043/20260613-141458-vit_small_patch16_224-224/model_best.pth.tar
+2026-06-13 20:01:51,221 - __main__ - INFO - ✓ Validation succeeded for seed 043
+2026-06-13 20:01:51,223 - __main__ - INFO - 
+Validating seed 044: output/train/vits_upper400k_local/seed_044/20260613-170736-vit_small_patch16_224-224/model_best.pth.tar
+2026-06-13 20:02:39,353 - __main__ - INFO - ✓ Validation succeeded for seed 044
+2026-06-13 20:02:39,358 - __main__ - INFO - Aggregated metrics saved to: ./results/vits_upper400k_local/multi_seed_aggregated_metrics.json
+2026-06-13 20:02:39,360 - __main__ - INFO - 
+Training report saved to: ./results/vits_upper400k_local/multi_seed_training_report.txt
+2026-06-13 20:02:39,360 - __main__ - INFO - 
+====================================================================================================
+2026-06-13 20:02:39,360 - __main__ - INFO -                                     MULTI-SEED TRAINING COMPLETE                                    
+2026-06-13 20:02:39,360 - __main__ - INFO -                           Results saved to: ./results/vits_upper400k_local                          
+2026-06-13 20:02:39,360 - __main__ - INFO - ====================================================================================================
+

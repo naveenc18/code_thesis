@@ -1,0 +1,53 @@
+================================================================================
+CLINICAL ERROR ANALYSIS REPORT
+================================================================================
+Total Classes: 3
+Total Samples: 3215
+
+Overall Accuracy: 91.04%
+--------------------------------------------------------------------------------
+
+PER-CLASS PERFORMANCE METRICS:
+--------------------------------------------------------------------------------
+
+Class: duodenum
+  Sensitivity (Recall):    38.46%  - Detection rate (TP / (TP + FN))
+  Specificity:             95.82%  - Correct rejection rate
+  Precision:               18.63%  - Accuracy when predicting this class
+  False Negatives:            48       - Missed cases (HIGH CLINICAL RISK)
+  False Positives:           131       - Over-detection (unnecessary work)
+  ⚠️  ISSUES: Low sensitivity (38.5%) - missing cases, High FN count (48) - many missed cases, High FP count (131) - over-diagnosis
+
+Class: esophagus
+  Sensitivity (Recall):    89.82%  - Detection rate (TP / (TP + FN))
+  Specificity:             97.25%  - Correct rejection rate
+  Precision:               87.33%  - Accuracy when predicting this class
+  False Negatives:            57       - Missed cases (HIGH CLINICAL RISK)
+  False Positives:            73       - Over-detection (unnecessary work)
+  ⚠️  ISSUES: High FN count (57) - many missed cases, High FP count (73) - over-diagnosis
+
+Class: stomach
+  Sensitivity (Recall):    92.90%  - Detection rate (TP / (TP + FN))
+  Specificity:             86.83%  - Correct rejection rate
+  Precision:               96.61%  - Accuracy when predicting this class
+  False Negatives:           183       - Missed cases (HIGH CLINICAL RISK)
+  False Positives:            84       - Over-detection (unnecessary work)
+  ⚠️  ISSUES: High FN count (183) - many missed cases, High FP count (84) - over-diagnosis
+
+--------------------------------------------------------------------------------
+ERROR DISTRIBUTION ANALYSIS:
+--------------------------------------------------------------------------------
+
+Total False Negatives (missed cases):     288  (50.0% of errors)
+Total False Positives (over-diagnosis):   288  (50.0% of errors)
+Total Classification Errors:             576  (0.2% error rate)
+
+--------------------------------------------------------------------------------
+CLASSES REQUIRING ATTENTION (Lowest Sensitivity):
+--------------------------------------------------------------------------------
+
+  • duodenum                       - Sensitivity: 38.46%, Missed: 48/78
+  • esophagus                      - Sensitivity: 89.82%, Missed: 57/560
+  • stomach                        - Sensitivity: 92.90%, Missed: 183/2577
+
+================================================================================

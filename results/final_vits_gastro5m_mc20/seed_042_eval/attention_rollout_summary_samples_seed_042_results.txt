@@ -1,0 +1,136 @@
+================================================================================
+ATTENTION ROLLOUT EXPLAINABILITY ANALYSIS REPORT (Vision Transformer)
+================================================================================
+
+SUMMARY
+--------------------------------------------------------------------------------
+Total samples analyzed: 10
+Visualizations generated: 10
+Image size: (224, 224)
+Patch size: 16
+Number of patches: 197
+
+VISUALIZATIONS
+--------------------------------------------------------------------------------
+
+Sample #76:
+  Predicted class: duodenum_ulcer
+  Confidence: 16.84%
+  Ground truth: duodenum_ulcer
+  Result: ✓ CORRECT
+  Output: ./results/final_vits_gastro5m_mc20/seed_042_eval/attention_rollout_visualizations/attention_rollout_sample_00076.png
+
+Sample #44:
+  Predicted class: stomach_inflammation
+  Confidence: 18.43%
+  Ground truth: duodenum_normal
+  Result: ❌ INCORRECT
+  Output: ./results/final_vits_gastro5m_mc20/seed_042_eval/attention_rollout_visualizations/attention_rollout_sample_00044.png
+
+Sample #590:
+  Predicted class: esophagus_normal
+  Confidence: 94.48%
+  Ground truth: esophagus_normal
+  Result: ✓ CORRECT
+  Output: ./results/final_vits_gastro5m_mc20/seed_042_eval/attention_rollout_visualizations/attention_rollout_sample_00590.png
+
+Sample #654:
+  Predicted class: lumen_blood
+  Confidence: 16.62%
+  Ground truth: lumen_blood
+  Result: ✓ CORRECT
+  Output: ./results/final_vits_gastro5m_mc20/seed_042_eval/attention_rollout_visualizations/attention_rollout_sample_00654.png
+
+Sample #464:
+  Predicted class: esophagus_normal
+  Confidence: 93.37%
+  Ground truth: esophagus_normal
+  Result: ✓ CORRECT
+  Output: ./results/final_vits_gastro5m_mc20/seed_042_eval/attention_rollout_visualizations/attention_rollout_sample_00464.png
+
+Sample #52:
+  Predicted class: duodenum_ulcer
+  Confidence: 95.34%
+  Ground truth: duodenum_ulcer
+  Result: ✓ CORRECT
+  Output: ./results/final_vits_gastro5m_mc20/seed_042_eval/attention_rollout_visualizations/attention_rollout_sample_00052.png
+
+Sample #473:
+  Predicted class: esophagus_normal
+  Confidence: 93.54%
+  Ground truth: esophagus_normal
+  Result: ✓ CORRECT
+  Output: ./results/final_vits_gastro5m_mc20/seed_042_eval/attention_rollout_visualizations/attention_rollout_sample_00473.png
+
+Sample #668:
+  Predicted class: duodenum_ulcer
+  Confidence: 15.65%
+  Ground truth: lumen_blood
+  Result: ❌ INCORRECT
+  Output: ./results/final_vits_gastro5m_mc20/seed_042_eval/attention_rollout_visualizations/attention_rollout_sample_00668.png
+
+Sample #605:
+  Predicted class: esophagus_varices
+  Confidence: 93.67%
+  Ground truth: esophagus_varices
+  Result: ✓ CORRECT
+  Output: ./results/final_vits_gastro5m_mc20/seed_042_eval/attention_rollout_visualizations/attention_rollout_sample_00605.png
+
+Sample #670:
+  Predicted class: stomach_varices
+  Confidence: 17.69%
+  Ground truth: lumen_blood
+  Result: ❌ INCORRECT
+  Output: ./results/final_vits_gastro5m_mc20/seed_042_eval/attention_rollout_visualizations/attention_rollout_sample_00670.png
+
+================================================================================
+ATTENTION ROLLOUT INTERPRETATION GUIDE
+================================================================================
+
+Attention Rollout visualizes how Vision Transformer layers aggregate spatial attention
+across the image. It shows which image patches the model focuses on for classification.
+
+KEY CONCEPTS:
+1. Attention Rollout Process:
+   - Extracts attention weights from each transformer layer
+   - Rolls out attention through layers via matrix multiplication
+   - Aggregates attention heads to get final attention map
+   - Upsamples from patch-space to full image resolution
+
+2. Color Interpretation:
+   - Bright regions (yellow/white): High attention, important for prediction
+   - Dark regions (purple/black): Low attention, less relevant
+   - Uniform/blurry: Model attends broadly without clear focus
+
+CLINICAL VALIDATION:
+1. Interpretability Check:
+   - Do attention maps highlight clinically relevant features?
+   - For endoscopy: lesions, polyps, landmarks, organ walls
+   - For tissue analysis: abnormalities, diagnostic features
+
+2. Focus Quality:
+   - Focused attention: Model has clear decision boundaries
+   - Scattered attention: Model may be using spurious features
+   - Missing regions: Potential blind spots in the model
+
+3. Consistency Analysis:
+   - Same conditions should show similar attention patterns
+   - Indicates the model learned meaningful features
+   - Helps identify failure modes
+
+4. Comparison with Grad-CAM:
+   - Attention Rollout: Naturally interpretable for transformers
+   - Grad-CAM: For CNN models (ResNet, EfficientNet, etc.)
+   - Use the appropriate explainability method for your model architecture
+
+DIAGNOSTIC INSIGHTS:
+- High-confidence correct predictions often show focused attention on true pathology
+- Misclassifications may show attention on irrelevant or artifact regions
+- Low-confidence predictions may show diffuse or conflicting attention patterns
+
+NEXT STEPS:
+- Review attention maps for clinical validity
+- Identify systematic attention failures or biases
+- Use insights to improve training data or model design
+- Cross-validate with other explainability methods
+        

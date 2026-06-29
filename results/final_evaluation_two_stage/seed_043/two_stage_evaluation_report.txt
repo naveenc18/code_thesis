@@ -1,0 +1,58 @@
+================================================================================
+TWO-STAGE CASCADING EVALUATION REPORT
+================================================================================
+
+STAGE 1: LOCALIZATION (stomach/esophagus/duodenum)
+--------------------------------------------------------------------------------
+  accuracy            : 0.9872
+  precision_macro     : 0.9306
+  recall_macro        : 0.9445
+  f1_macro            : 0.9373
+  auc_roc             : 0.9965
+  auc_pr              : 0.9510
+  ece                 : 0.0676
+  mce                 : 0.1769
+  brier_score         : 0.0051
+
+STAGE 2: DISEASE CLASSIFICATION (Using Predicted Locations)
+--------------------------------------------------------------------------------
+  accuracy            : 0.9428
+  precision_macro     : 0.8179
+  recall_macro        : 0.7339
+  f1_macro            : 0.7490
+  auc_roc             : 0.9564
+  auc_pr              : 0.7711
+  ece                 : 0.0608
+  mce                 : 0.2877
+  brier_score         : 0.0012
+  disease_class_names : ['duodenum_normal', 'duodenum_polyp', 'duodenum_ulcer', 'esophagus_barretts', 'esophagus_cancer', 'esophagus_inflammation', 'esophagus_normal', 'esophagus_polyp', 'esophagus_varices', 'stomach_cancer', 'stomach_inflammation', 'stomach_normal', 'stomach_polyp', 'stomach_ulcer', 'stomach_varices']
+  Disease classes   : duodenum_normal, duodenum_polyp, duodenum_ulcer, esophagus_barretts, esophagus_cancer, esophagus_inflammation, esophagus_normal, esophagus_polyp, esophagus_varices, stomach_cancer, stomach_inflammation, stomach_normal, stomach_polyp, stomach_ulcer, stomach_varices
+
+SUMMARY
+--------------------------------------------------------------------------------
+  total_samples       : 3215
+  localization_accuracy: 0.9872472783825816
+  disease_accuracy    : 0.9427682737169518
+  cascading_accuracy  : 0.9427682737169518
+
+Location Distribution (Ground Truth)
+  duodenum       : 78
+  esophagus      : 560
+  stomach        : 2577
+
+Disease Distribution (Ground Truth)
+  duodenum_normal: 47
+  duodenum_polyp : 5
+  duodenum_ulcer : 26
+  esophagus_barretts: 42
+  esophagus_cancer: 11
+  esophagus_inflammation: 180
+  esophagus_normal: 287
+  esophagus_polyp: 5
+  esophagus_varices: 35
+  stomach_cancer : 18
+  stomach_inflammation: 49
+  stomach_normal : 2401
+  stomach_polyp  : 51
+  stomach_ulcer  : 42
+  stomach_varices: 16

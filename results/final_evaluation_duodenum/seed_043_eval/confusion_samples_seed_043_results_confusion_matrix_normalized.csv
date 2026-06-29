@@ -1,0 +1,4 @@
+,duodenum_normal,duodenum_polyp,duodenum_ulcer
+duodenum_normal,1.0,0.0,0.0
+duodenum_polyp,0.0,0.2,0.8
+duodenum_ulcer,0.038461538461538464,0.0,0.9615384615384616

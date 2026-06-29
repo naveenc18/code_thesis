@@ -1,0 +1,151 @@
+====================================================================================================
+                    MULTI-SEED TRAINING REPORT (UPDATED WITH ALL CLASS METRICS)                     
+====================================================================================================
+
+Date: 2026-06-20 19:08:58
+Output Directory: ./results/final_evaluation_stomach
+
+EVALUATION SUMMARY
+----------------------------------------------------------------------------------------------------
+Number of seeds: 3
+Seeds evaluated: [42, 43, 44]
+Evaluated checkpoints: 3
+
+AGGREGATED METRICS (Mean ± 95% CI)
+----------------------------------------------------------------------------------------------------
+Metric                                                       Mean            Std                        95% CI
+----------------------------------------------------------------------------------------------------
+auc_pr                                                     0.8622         0.0241              [0.8349, 0.8894]
+auc_roc                                                    0.9854         0.0105              [0.9735, 0.9973]
+brier_score                                                0.0054         0.0005              [0.0048, 0.0060]
+ece                                                        0.0816         0.0024              [0.0788, 0.0843]
+img_size                                                 224.0000         0.0000          [224.0000, 224.0000]
+macro_f1_score                                             0.8147         0.0145              [0.7982, 0.8311]
+mce                                                        0.4357         0.2365              [0.1681, 0.7033]
+stomach_cancer_f1                                          0.6873         0.0554              [0.6246, 0.7499]
+stomach_cancer_precision                                   0.8755         0.1165              [0.7437, 1.0073]
+stomach_cancer_recall                                      0.5741         0.0849              [0.4780, 0.6701]
+stomach_cancer_support                                    18.0000         0.0000            [18.0000, 18.0000]
+stomach_inflammation_f1                                    0.8279         0.0099              [0.8167, 0.8391]
+stomach_inflammation_precision                             0.8557         0.0165              [0.8370, 0.8743]
+stomach_inflammation_recall                                0.8027         0.0312              [0.7674, 0.8380]
+stomach_inflammation_support                              49.0000         0.0000            [49.0000, 49.0000]
+stomach_normal_f1                                          0.9971         0.0004              [0.9967, 0.9975]
+stomach_normal_precision                                   0.9958         0.0007              [0.9950, 0.9967]
+stomach_normal_recall                                      0.9983         0.0007              [0.9975, 0.9992]
+stomach_normal_support                                  2401.0000         0.0000        [2401.0000, 2401.0000]
+stomach_polyp_f1                                           0.7692         0.0063              [0.7621, 0.7764]
+stomach_polyp_precision                                    0.7892         0.0299              [0.7553, 0.8231]
+stomach_polyp_recall                                       0.7516         0.0300              [0.7177, 0.7855]
+stomach_polyp_support                                     51.0000         0.0000            [51.0000, 51.0000]
+stomach_ulcer_f1                                           0.7417         0.0042              [0.7369, 0.7465]
+stomach_ulcer_precision                                    0.7050         0.0386              [0.6613, 0.7487]
+stomach_ulcer_recall                                       0.7857         0.0412              [0.7390, 0.8324]
+stomach_ulcer_support                                     42.0000         0.0000            [42.0000, 42.0000]
+stomach_varices_f1                                         0.8648         0.0251              [0.8363, 0.8932]
+stomach_varices_precision                                  0.8651         0.0643              [0.7923, 0.9378]
+stomach_varices_recall                                     0.8750         0.1083              [0.7525, 0.9975]
+stomach_varices_support                                   16.0000         0.0000            [16.0000, 16.0000]
+
+
+INDIVIDUAL SEED RESULTS
+----------------------------------------------------------------------------------------------------
+
+Seed 042:
+  auc_pr: 0.8628
+  auc_roc: 0.9947
+  brier_score: 0.0051
+  ece: 0.0807
+  img_size: 224
+  macro_f1_score: 0.8098
+  mce: 0.3109
+  stomach_cancer_f1: 0.6452
+  stomach_cancer_precision: 0.7692
+  stomach_cancer_recall: 0.5556
+  stomach_cancer_support: 18
+  stomach_inflammation_f1: 0.8367
+  stomach_inflammation_precision: 0.8367
+  stomach_inflammation_recall: 0.8367
+  stomach_inflammation_support: 49
+  stomach_normal_f1: 0.9969
+  stomach_normal_precision: 0.9963
+  stomach_normal_recall: 0.9975
+  stomach_normal_support: 2401
+  stomach_polyp_f1: 0.7692
+  stomach_polyp_precision: 0.7547
+  stomach_polyp_recall: 0.7843
+  stomach_polyp_support: 51
+  stomach_ulcer_f1: 0.7442
+  stomach_ulcer_precision: 0.7273
+  stomach_ulcer_recall: 0.7619
+  stomach_ulcer_support: 42
+  stomach_varices_f1: 0.8667
+  stomach_varices_precision: 0.9286
+  stomach_varices_recall: 0.8125
+  stomach_varices_support: 16
+
+Seed 043:
+  auc_pr: 0.8859
+  auc_roc: 0.9876
+  brier_score: 0.0051
+  ece: 0.0843
+  img_size: 224
+  macro_f1_score: 0.8310
+  mce: 0.2877
+  stomach_cancer_f1: 0.7500
+  stomach_cancer_precision: 0.8571
+  stomach_cancer_recall: 0.6667
+  stomach_cancer_support: 18
+  stomach_inflammation_f1: 0.8298
+  stomach_inflammation_precision: 0.8667
+  stomach_inflammation_recall: 0.7959
+  stomach_inflammation_support: 49
+  stomach_normal_f1: 0.9975
+  stomach_normal_precision: 0.9963
+  stomach_normal_recall: 0.9988
+  stomach_normal_support: 2401
+  stomach_polyp_f1: 0.7755
+  stomach_polyp_precision: 0.8085
+  stomach_polyp_recall: 0.7451
+  stomach_polyp_support: 51
+  stomach_ulcer_f1: 0.7442
+  stomach_ulcer_precision: 0.7273
+  stomach_ulcer_recall: 0.7619
+  stomach_ulcer_support: 42
+  stomach_varices_f1: 0.8889
+  stomach_varices_precision: 0.8000
+  stomach_varices_recall: 1.0000
+  stomach_varices_support: 16
+
+Seed 044:
+  auc_pr: 0.8378
+  auc_roc: 0.9740
+  brier_score: 0.0060
+  ece: 0.0797
+  img_size: 224
+  macro_f1_score: 0.8032
+  mce: 0.7084
+  stomach_cancer_f1: 0.6667
+  stomach_cancer_precision: 1.0000
+  stomach_cancer_recall: 0.5000
+  stomach_cancer_support: 18
+  stomach_inflammation_f1: 0.8172
+  stomach_inflammation_precision: 0.8636
+  stomach_inflammation_recall: 0.7755
+  stomach_inflammation_support: 49
+  stomach_normal_f1: 0.9969
+  stomach_normal_precision: 0.9950
+  stomach_normal_recall: 0.9988
+  stomach_normal_support: 2401
+  stomach_polyp_f1: 0.7629
+  stomach_polyp_precision: 0.8043
+  stomach_polyp_recall: 0.7255
+  stomach_polyp_support: 51
+  stomach_ulcer_f1: 0.7368
+  stomach_ulcer_precision: 0.6604
+  stomach_ulcer_recall: 0.8333
+  stomach_ulcer_support: 42
+  stomach_varices_f1: 0.8387
+  stomach_varices_precision: 0.8667
+  stomach_varices_recall: 0.8125
+  stomach_varices_support: 16

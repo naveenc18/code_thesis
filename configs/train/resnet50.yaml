@@ -1,0 +1,22 @@
+batch_size: 64
+epochs: 100
+eval_metric: auc_pr_macro
+log_interval: 20
+lr: 0.001
+model: resnet50
+pretrained: true
+pretrained_path: ''
+data_dir: ''
+class_map: ''
+num_classes: 
+output: ''
+repeat_class: []
+repeat_factor: []
+sched: cosine
+scale:
+- 1.0
+- 1.0
+train_split: train
+val_split: val
+warmup_epochs: 10
+workers: 4

@@ -1,0 +1,351 @@
+====================================================================================================
+                                     MULTI-SEED TRAINING REPORT                                     
+====================================================================================================
+
+Date: 2026-06-20 22:44:49
+Output Directory: ./results/final_vits_gastro5m_mc20
+
+TRAINING SUMMARY
+----------------------------------------------------------------------------------------------------
+Number of seeds: 3
+Seeds used: [42, 43, 44]
+Total trainings: 3
+Successful trainings: 3
+
+TRAINING DETAILS
+----------------------------------------------------------------------------------------------------
+  Seed 042: ✓ SUCCESS
+    Checkpoint: output/final_trained_models/vits_gastro5m_mc20/seed_042/20260620-175301-vit_small_patch16_224-224/model_best.pth.tar
+
+  Seed 043: ✓ SUCCESS
+    Checkpoint: output/final_trained_models/vits_gastro5m_mc20/seed_043/20260620-192850-vit_small_patch16_224-224/model_best.pth.tar
+
+  Seed 044: ✓ SUCCESS
+    Checkpoint: output/final_trained_models/vits_gastro5m_mc20/seed_044/20260620-210621-vit_small_patch16_224-224/model_best.pth.tar
+
+
+EVALUATION SUMMARY
+----------------------------------------------------------------------------------------------------
+Evaluated checkpoints: 3
+
+
+AGGREGATED METRICS (Mean ± 95% CI)
+----------------------------------------------------------------------------------------------------
+Metric                                             Mean            Std                        95% CI
+----------------------------------------------------------------------------------------------------
+auc_pr                                           0.7428         0.0162              [0.7244, 0.7612]
+auc_roc                                          0.9743         0.0047              [0.9690, 0.9795]
+brier_score                                      0.0010         0.0001              [0.0008, 0.0011]
+duodenum_normal_f1                               0.8126         0.0085              [0.8030, 0.8221]
+duodenum_normal_precision                        0.7961         0.0163              [0.7777, 0.8145]
+duodenum_normal_recall                           0.8298         0.0000              [0.8298, 0.8298]
+duodenum_normal_support                         47.0000         0.0000            [47.0000, 47.0000]
+duodenum_polyp_f1                                0.7222         0.0481              [0.6678, 0.7767]
+duodenum_polyp_precision                         0.9167         0.1443              [0.7533, 1.0800]
+duodenum_polyp_recall                            0.6000         0.0000              [0.6000, 0.6000]
+duodenum_polyp_support                           5.0000         0.0000              [5.0000, 5.0000]
+duodenum_ulcer_f1                                0.4720         0.1684              [0.2815, 0.6626]
+duodenum_ulcer_precision                         0.5310         0.0406              [0.4851, 0.5769]
+duodenum_ulcer_recall                            0.4615         0.2340              [0.1968, 0.7263]
+duodenum_ulcer_support                          26.0000         0.0000            [26.0000, 26.0000]
+ece                                              0.0727         0.0010              [0.0717, 0.0738]
+esophagus_barretts_f1                            0.5284         0.0375              [0.4860, 0.5708]
+esophagus_barretts_precision                     0.5403         0.0876              [0.4412, 0.6395]
+esophagus_barretts_recall                        0.5238         0.0238              [0.4969, 0.5508]
+esophagus_barretts_support                      42.0000         0.0000            [42.0000, 42.0000]
+esophagus_cancer_f1                              0.6186         0.1384              [0.4620, 0.7753]
+esophagus_cancer_precision                       0.6898         0.2834              [0.3691, 1.0105]
+esophagus_cancer_recall                          0.6061         0.1389              [0.4489, 0.7632]
+esophagus_cancer_support                        11.0000         0.0000            [11.0000, 11.0000]
+esophagus_inflammation_f1                        0.7515         0.0175              [0.7317, 0.7713]
+esophagus_inflammation_precision                 0.7535         0.0800              [0.6629, 0.8440]
+esophagus_inflammation_recall                    0.7574         0.0525              [0.6980, 0.8168]
+esophagus_inflammation_support                 180.0000         0.0000          [180.0000, 180.0000]
+esophagus_normal_f1                              0.8388         0.0465              [0.7862, 0.8914]
+esophagus_normal_precision                       0.8456         0.0417              [0.7983, 0.8928]
+esophagus_normal_recall                          0.8432         0.1243              [0.7025, 0.9839]
+esophagus_normal_support                       287.0000         0.0000          [287.0000, 287.0000]
+esophagus_polyp_f1                               0.5926         0.5132              [0.0119, 1.1733]
+esophagus_polyp_precision                        0.6667         0.5774              [0.0133, 1.3200]
+esophagus_polyp_recall                           0.5333         0.4619              [0.0107, 1.0560]
+esophagus_polyp_support                          5.0000         0.0000              [5.0000, 5.0000]
+esophagus_varices_f1                             0.8908         0.0654              [0.8168, 0.9648]
+esophagus_varices_precision                      0.8965         0.0835              [0.8020, 0.9910]
+esophagus_varices_recall                         0.8857         0.0495              [0.8297, 0.9417]
+esophagus_varices_support                       35.0000         0.0000            [35.0000, 35.0000]
+img_size                                       224.0000         0.0000          [224.0000, 224.0000]
+lumen_blood_f1                                   0.7667         0.0227              [0.7410, 0.7923]
+lumen_blood_precision                            0.8491         0.0300              [0.8151, 0.8831]
+lumen_blood_recall                               0.7011         0.0527              [0.6415, 0.7608]
+lumen_blood_support                             58.0000         0.0000            [58.0000, 58.0000]
+macro_f1_score                                   0.7002         0.0211              [0.6763, 0.7241]
+mce                                              0.1933         0.0359              [0.1527, 0.2340]
+stomach_cancer_f1                                0.4078         0.0960              [0.2992, 0.5164]
+stomach_cancer_precision                         0.6926         0.1672              [0.5034, 0.8818]
+stomach_cancer_recall                            0.2963         0.0849              [0.2003, 0.3923]
+stomach_cancer_support                          18.0000         0.0000            [18.0000, 18.0000]
+stomach_inflammation_f1                          0.7186         0.0441              [0.6687, 0.7685]
+stomach_inflammation_precision                   0.7647         0.0424              [0.7167, 0.8127]
+stomach_inflammation_recall                      0.6871         0.1124              [0.5599, 0.8143]
+stomach_inflammation_support                    49.0000         0.0000            [49.0000, 49.0000]
+stomach_normal_f1                                0.9909         0.0005              [0.9902, 0.9915]
+stomach_normal_precision                         0.9893         0.0022              [0.9868, 0.9919]
+stomach_normal_recall                            0.9924         0.0021              [0.9900, 0.9947]
+stomach_normal_support                        2401.0000         0.0000        [2401.0000, 2401.0000]
+stomach_polyp_f1                                 0.7204         0.0488              [0.6652, 0.7756]
+stomach_polyp_precision                          0.7306         0.0169              [0.7115, 0.7497]
+stomach_polyp_recall                             0.7124         0.0792              [0.6227, 0.8021]
+stomach_polyp_support                           51.0000         0.0000            [51.0000, 51.0000]
+stomach_ulcer_f1                                 0.5809         0.0566              [0.5168, 0.6450]
+stomach_ulcer_precision                          0.5109         0.0883              [0.4110, 0.6108]
+stomach_ulcer_recall                             0.6825         0.0364              [0.6414, 0.7237]
+stomach_ulcer_support                           42.0000         0.0000            [42.0000, 42.0000]
+stomach_varices_f1                               0.7906         0.0912              [0.6874, 0.8938]
+stomach_varices_precision                        0.6995         0.1259              [0.5570, 0.8420]
+stomach_varices_recall                           0.9167         0.0361              [0.8758, 0.9575]
+stomach_varices_support                         16.0000         0.0000            [16.0000, 16.0000]
+
+
+INDIVIDUAL SEED RESULTS
+----------------------------------------------------------------------------------------------------
+
+Seed 042:
+  auc_pr: 0.7577
+  auc_roc: 0.9789
+  brier_score: 0.0011
+  duodenum_normal_f1: 0.8041237113402062
+  duodenum_normal_precision: 0.78
+  duodenum_normal_recall: 0.8297872340425532
+  duodenum_normal_support: 47
+  duodenum_polyp_f1: 0.6666666666666666
+  duodenum_polyp_precision: 0.75
+  duodenum_polyp_recall: 0.6
+  duodenum_polyp_support: 5
+  duodenum_ulcer_f1: 0.5769230769230769
+  duodenum_ulcer_precision: 0.5769230769230769
+  duodenum_ulcer_recall: 0.5769230769230769
+  duodenum_ulcer_support: 26
+  ece: 0.0727
+  esophagus_barretts_f1: 0.4893617021276595
+  esophagus_barretts_precision: 0.4423076923076923
+  esophagus_barretts_recall: 0.5476190476190477
+  esophagus_barretts_support: 42
+  esophagus_cancer_f1: 0.7777777777777778
+  esophagus_cancer_precision: 1.0
+  esophagus_cancer_recall: 0.6363636363636364
+  esophagus_cancer_support: 11
+  esophagus_inflammation_f1: 0.7313432835820896
+  esophagus_inflammation_precision: 0.6621621621621622
+  esophagus_inflammation_recall: 0.8166666666666667
+  esophagus_inflammation_support: 180
+  esophagus_normal_f1: 0.78515625
+  esophagus_normal_precision: 0.8933333333333333
+  esophagus_normal_recall: 0.7003484320557491
+  esophagus_normal_support: 287
+  esophagus_polyp_f1: 0.8888888888888888
+  esophagus_polyp_precision: 1.0
+  esophagus_polyp_recall: 0.8
+  esophagus_polyp_support: 5
+  esophagus_varices_f1: 0.9411764705882352
+  esophagus_varices_precision: 0.9696969696969696
+  esophagus_varices_recall: 0.9142857142857144
+  esophagus_varices_support: 35
+  img_size: 224
+  lumen_blood_f1: 0.7927927927927928
+  lumen_blood_precision: 0.8301886792452831
+  lumen_blood_recall: 0.7586206896551724
+  lumen_blood_support: 58
+  macro_f1_score: 0.7233
+  mce: 0.1583
+  stomach_cancer_f1: 0.3478260869565217
+  stomach_cancer_precision: 0.8
+  stomach_cancer_recall: 0.2222222222222222
+  stomach_cancer_support: 18
+  stomach_inflammation_f1: 0.7692307692307693
+  stomach_inflammation_precision: 0.7272727272727273
+  stomach_inflammation_recall: 0.8163265306122449
+  stomach_inflammation_support: 49
+  stomach_normal_f1: 0.9906658369632856
+  stomach_normal_precision: 0.9867768595041322
+  stomach_normal_recall: 0.994585589337776
+  stomach_normal_support: 2401
+  stomach_polyp_f1: 0.6666666666666666
+  stomach_polyp_precision: 0.7111111111111111
+  stomach_polyp_recall: 0.6274509803921569
+  stomach_polyp_support: 51
+  stomach_ulcer_f1: 0.6444444444444445
+  stomach_ulcer_precision: 0.6041666666666666
+  stomach_ulcer_recall: 0.6904761904761905
+  stomach_ulcer_support: 42
+  stomach_varices_f1: 0.7
+  stomach_varices_precision: 0.5833333333333334
+  stomach_varices_recall: 0.875
+  stomach_varices_support: 16
+
+Seed 043:
+  auc_pr: 0.7255
+  auc_roc: 0.9696
+  brier_score: 0.0009
+  duodenum_normal_f1: 0.8210526315789474
+  duodenum_normal_precision: 0.8125
+  duodenum_normal_recall: 0.8297872340425532
+  duodenum_normal_support: 47
+  duodenum_polyp_f1: 0.75
+  duodenum_polyp_precision: 1.0
+  duodenum_polyp_recall: 0.6
+  duodenum_polyp_support: 5
+  duodenum_ulcer_f1: 0.2777777777777778
+  duodenum_ulcer_precision: 0.5
+  duodenum_ulcer_recall: 0.1923076923076923
+  duodenum_ulcer_support: 26
+  ece: 0.0737
+  esophagus_barretts_f1: 0.5316455696202531
+  esophagus_barretts_precision: 0.5675675675675675
+  esophagus_barretts_recall: 0.5
+  esophagus_barretts_support: 42
+  esophagus_cancer_f1: 0.5263157894736842
+  esophagus_cancer_precision: 0.625
+  esophagus_cancer_recall: 0.4545454545454545
+  esophagus_cancer_support: 11
+  esophagus_inflammation_f1: 0.7610619469026548
+  esophagus_inflammation_precision: 0.8113207547169812
+  esophagus_inflammation_recall: 0.7166666666666667
+  esophagus_inflammation_support: 180
+  esophagus_normal_f1: 0.867862969004894
+  esophagus_normal_precision: 0.8159509202453987
+  esophagus_normal_recall: 0.926829268292683
+  esophagus_normal_support: 287
+  esophagus_polyp_f1: 0.8888888888888888
+  esophagus_polyp_precision: 1.0
+  esophagus_polyp_recall: 0.8
+  esophagus_polyp_support: 5
+  esophagus_varices_f1: 0.8169014084507042
+  esophagus_varices_precision: 0.8055555555555556
+  esophagus_varices_recall: 0.8285714285714286
+  esophagus_varices_support: 35
+  img_size: 224
+  lumen_blood_f1: 0.7547169811320755
+  lumen_blood_precision: 0.8333333333333334
+  lumen_blood_recall: 0.6896551724137931
+  lumen_blood_support: 58
+  macro_f1_score: 0.6955
+  mce: 0.2301
+  stomach_cancer_f1: 0.3571428571428571
+  stomach_cancer_precision: 0.5
+  stomach_cancer_recall: 0.2777777777777778
+  stomach_cancer_support: 18
+  stomach_inflammation_f1: 0.6976744186046512
+  stomach_inflammation_precision: 0.8108108108108109
+  stomach_inflammation_recall: 0.6122448979591837
+  stomach_inflammation_support: 49
+  stomach_normal_f1: 0.990420658059142
+  stomach_normal_precision: 0.990420658059142
+  stomach_normal_recall: 0.990420658059142
+  stomach_normal_support: 2401
+  stomach_polyp_f1: 0.7619047619047619
+  stomach_polyp_precision: 0.7407407407407407
+  stomach_polyp_recall: 0.7843137254901961
+  stomach_polyp_support: 51
+  stomach_ulcer_f1: 0.5357142857142857
+  stomach_ulcer_precision: 0.4285714285714285
+  stomach_ulcer_recall: 0.7142857142857143
+  stomach_ulcer_support: 42
+  stomach_varices_f1: 0.7894736842105263
+  stomach_varices_precision: 0.6818181818181818
+  stomach_varices_recall: 0.9375
+  stomach_varices_support: 16
+
+Seed 044:
+  auc_pr: 0.7452
+  auc_roc: 0.9743
+  brier_score: 0.0009
+  duodenum_normal_f1: 0.8125
+  duodenum_normal_precision: 0.7959183673469388
+  duodenum_normal_recall: 0.8297872340425532
+  duodenum_normal_support: 47
+  duodenum_polyp_f1: 0.75
+  duodenum_polyp_precision: 1.0
+  duodenum_polyp_recall: 0.6
+  duodenum_polyp_support: 5
+  duodenum_ulcer_f1: 0.5614035087719298
+  duodenum_ulcer_precision: 0.5161290322580645
+  duodenum_ulcer_recall: 0.6153846153846154
+  duodenum_ulcer_support: 26
+  ece: 0.0718
+  esophagus_barretts_f1: 0.5641025641025641
+  esophagus_barretts_precision: 0.6111111111111112
+  esophagus_barretts_recall: 0.5238095238095238
+  esophagus_barretts_support: 42
+  esophagus_cancer_f1: 0.5517241379310345
+  esophagus_cancer_precision: 0.4444444444444444
+  esophagus_cancer_recall: 0.7272727272727273
+  esophagus_cancer_support: 11
+  esophagus_inflammation_f1: 0.7621776504297995
+  esophagus_inflammation_precision: 0.7869822485207101
+  esophagus_inflammation_recall: 0.7388888888888889
+  esophagus_inflammation_support: 180
+  esophagus_normal_f1: 0.8633333333333333
+  esophagus_normal_precision: 0.8274760383386581
+  esophagus_normal_recall: 0.902439024390244
+  esophagus_normal_support: 287
+  esophagus_polyp_f1: 0.0
+  esophagus_polyp_precision: 0.0
+  esophagus_polyp_recall: 0.0
+  esophagus_polyp_support: 5
+  esophagus_varices_f1: 0.9142857142857144
+  esophagus_varices_precision: 0.9142857142857144
+  esophagus_varices_recall: 0.9142857142857144
+  esophagus_varices_support: 35
+  img_size: 224
+  lumen_blood_f1: 0.7524752475247525
+  lumen_blood_precision: 0.8837209302325582
+  lumen_blood_recall: 0.6551724137931034
+  lumen_blood_support: 58
+  macro_f1_score: 0.6818
+  mce: 0.1916
+  stomach_cancer_f1: 0.5185185185185185
+  stomach_cancer_precision: 0.7777777777777778
+  stomach_cancer_recall: 0.3888888888888889
+  stomach_cancer_support: 18
+  stomach_inflammation_f1: 0.6888888888888889
+  stomach_inflammation_precision: 0.7560975609756098
+  stomach_inflammation_recall: 0.6326530612244898
+  stomach_inflammation_support: 49
+  stomach_normal_f1: 0.9914672216441208
+  stomach_normal_precision: 0.9908485856905158
+  stomach_normal_recall: 0.9920866305705957
+  stomach_normal_support: 2401
+  stomach_polyp_f1: 0.7326732673267327
+  stomach_polyp_precision: 0.74
+  stomach_polyp_recall: 0.7254901960784313
+  stomach_polyp_support: 51
+  stomach_ulcer_f1: 0.5625
+  stomach_ulcer_precision: 0.5
+  stomach_ulcer_recall: 0.6428571428571429
+  stomach_ulcer_support: 42
+  stomach_varices_f1: 0.8823529411764706
+  stomach_varices_precision: 0.8333333333333334
+  stomach_varices_recall: 0.9375
+  stomach_varices_support: 16
+
+
+ROBUSTNESS ANALYSIS
+----------------------------------------------------------------------------------------------------
+
+The multi-seed evaluation demonstrates model robustness and reproducibility:
+
+1. STABILITY: Low standard deviation indicates consistent learning across random initializations
+2. CONFIDENCE: Confidence intervals provide statistical bounds on expected performance
+3. GENERALIZATION: Variance shows sensitivity to initialization - lower variance = more robust
+
+INTERPRETATION:
+- If std < mean * 0.05: Model is very stable across seeds (robust)
+- If std ~ mean * 0.05-0.10: Model is reasonably stable
+- If std > mean * 0.10: Model shows high sensitivity to initialization (less robust)
+
+RECOMMENDATIONS:
+- Use these confidence intervals in thesis to demonstrate statistical rigor
+- Report: "Model achieves X% accuracy (mean ± CI%) across N seeds"
+- Lower CI ranges strengthen claims about deployment reliability
+        
+====================================================================================================

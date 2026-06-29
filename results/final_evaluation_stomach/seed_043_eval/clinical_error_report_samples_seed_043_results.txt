@@ -1,0 +1,75 @@
+================================================================================
+CLINICAL ERROR ANALYSIS REPORT
+================================================================================
+Total Classes: 6
+Total Samples: 2577
+
+Overall Accuracy: 98.37%
+--------------------------------------------------------------------------------
+
+PER-CLASS PERFORMANCE METRICS:
+--------------------------------------------------------------------------------
+
+Class: stomach_cancer
+  Sensitivity (Recall):    66.67%  - Detection rate (TP / (TP + FN))
+  Specificity:             99.92%  - Correct rejection rate
+  Precision:               85.71%  - Accuracy when predicting this class
+  False Negatives:             6       - Missed cases (HIGH CLINICAL RISK)
+  False Positives:             2       - Over-detection (unnecessary work)
+  ⚠️  ISSUES: Low sensitivity (66.7%) - missing cases, High FN count (6) - many missed cases
+
+Class: stomach_polyp
+  Sensitivity (Recall):    74.51%  - Detection rate (TP / (TP + FN))
+  Specificity:             99.64%  - Correct rejection rate
+  Precision:               80.85%  - Accuracy when predicting this class
+  False Negatives:            13       - Missed cases (HIGH CLINICAL RISK)
+  False Positives:             9       - Over-detection (unnecessary work)
+  ⚠️  ISSUES: Low sensitivity (74.5%) - missing cases, High FN count (13) - many missed cases
+
+Class: stomach_ulcer
+  Sensitivity (Recall):    76.19%  - Detection rate (TP / (TP + FN))
+  Specificity:             99.53%  - Correct rejection rate
+  Precision:               72.73%  - Accuracy when predicting this class
+  False Negatives:            10       - Missed cases (HIGH CLINICAL RISK)
+  False Positives:            12       - Over-detection (unnecessary work)
+  ⚠️  ISSUES: Low sensitivity (76.2%) - missing cases, High FN count (10) - many missed cases, High FP count (12) - over-diagnosis
+
+Class: stomach_inflammation
+  Sensitivity (Recall):    79.59%  - Detection rate (TP / (TP + FN))
+  Specificity:             99.76%  - Correct rejection rate
+  Precision:               86.67%  - Accuracy when predicting this class
+  False Negatives:            10       - Missed cases (HIGH CLINICAL RISK)
+  False Positives:             6       - Over-detection (unnecessary work)
+  ⚠️  ISSUES: Low sensitivity (79.6%) - missing cases, High FN count (10) - many missed cases
+
+Class: stomach_normal
+  Sensitivity (Recall):    99.88%  - Detection rate (TP / (TP + FN))
+  Specificity:             94.89%  - Correct rejection rate
+  Precision:               99.63%  - Accuracy when predicting this class
+  False Negatives:             3       - Missed cases (HIGH CLINICAL RISK)
+  False Positives:             9       - Over-detection (unnecessary work)
+
+Class: stomach_varices
+  Sensitivity (Recall):    100.00%  - Detection rate (TP / (TP + FN))
+  Specificity:             99.84%  - Correct rejection rate
+  Precision:               80.00%  - Accuracy when predicting this class
+  False Negatives:             0       - Missed cases (HIGH CLINICAL RISK)
+  False Positives:             4       - Over-detection (unnecessary work)
+
+--------------------------------------------------------------------------------
+ERROR DISTRIBUTION ANALYSIS:
+--------------------------------------------------------------------------------
+
+Total False Negatives (missed cases):      42  (50.0% of errors)
+Total False Positives (over-diagnosis):    42  (50.0% of errors)
+Total Classification Errors:              84  (0.0% error rate)
+
+--------------------------------------------------------------------------------
+CLASSES REQUIRING ATTENTION (Lowest Sensitivity):
+--------------------------------------------------------------------------------
+
+  • stomach_cancer                 - Sensitivity: 66.67%, Missed: 6/18
+  • stomach_polyp                  - Sensitivity: 74.51%, Missed: 13/51
+  • stomach_ulcer                  - Sensitivity: 76.19%, Missed: 10/42
+
+================================================================================

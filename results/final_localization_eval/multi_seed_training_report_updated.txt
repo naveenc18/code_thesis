@@ -1,0 +1,103 @@
+====================================================================================================
+                    MULTI-SEED TRAINING REPORT (UPDATED WITH ALL CLASS METRICS)                     
+====================================================================================================
+
+Date: 2026-06-20 18:04:14
+Output Directory: ./results/final_localization_eval
+
+EVALUATION SUMMARY
+----------------------------------------------------------------------------------------------------
+Number of seeds: 3
+Seeds evaluated: [42, 43, 44]
+Evaluated checkpoints: 3
+
+AGGREGATED METRICS (Mean ± 95% CI)
+----------------------------------------------------------------------------------------------------
+Metric                                                       Mean            Std                        95% CI
+----------------------------------------------------------------------------------------------------
+auc_pr                                                     0.9536         0.0050              [0.9479, 0.9592]
+auc_roc                                                    0.9959         0.0021              [0.9935, 0.9983]
+brier_score                                                0.0063         0.0013              [0.0049, 0.0077]
+duodenum_f1                                                0.8313         0.0026              [0.8284, 0.8343]
+duodenum_precision                                         0.7706         0.0360              [0.7299, 0.8113]
+duodenum_recall                                            0.9060         0.0518              [0.8474, 0.9646]
+duodenum_support                                          78.0000         0.0000            [78.0000, 78.0000]
+ece                                                        0.0622         0.0047              [0.0568, 0.0675]
+esophagus_f1                                               0.9803         0.0065              [0.9729, 0.9877]
+esophagus_precision                                        0.9711         0.0190              [0.9496, 0.9927]
+esophagus_recall                                           0.9899         0.0068              [0.9822, 0.9975]
+esophagus_support                                        560.0000         0.0000          [560.0000, 560.0000]
+img_size                                                 224.0000         0.0000          [224.0000, 224.0000]
+macro_f1_score                                             0.9339         0.0034              [0.9301, 0.9377]
+mce                                                        0.2216         0.1585              [0.0422, 0.4010]
+stomach_f1                                                 0.9901         0.0018              [0.9880, 0.9921]
+stomach_precision                                          0.9949         0.0029              [0.9916, 0.9982]
+stomach_recall                                             0.9853         0.0061              [0.9784, 0.9921]
+stomach_support                                         2577.0000         0.0000        [2577.0000, 2577.0000]
+
+
+INDIVIDUAL SEED RESULTS
+----------------------------------------------------------------------------------------------------
+
+Seed 042:
+  auc_pr: 0.9504
+  auc_roc: 0.9935
+  brier_score: 0.0076
+  duodenum_f1: 0.8284
+  duodenum_precision: 0.7692
+  duodenum_recall: 0.8974
+  duodenum_support: 78
+  ece: 0.0596
+  esophagus_f1: 0.9746
+  esophagus_precision: 0.9570
+  esophagus_recall: 0.9929
+  esophagus_support: 560
+  img_size: 224
+  macro_f1_score: 0.9306
+  mce: 0.0902
+  stomach_f1: 0.9887
+  stomach_precision: 0.9953
+  stomach_recall: 0.9821
+  stomach_support: 2577
+
+Seed 043:
+  auc_pr: 0.9510
+  auc_roc: 0.9965
+  brier_score: 0.0051
+  duodenum_f1: 0.8323
+  duodenum_precision: 0.8072
+  duodenum_recall: 0.8590
+  duodenum_support: 78
+  ece: 0.0676
+  esophagus_f1: 0.9874
+  esophagus_precision: 0.9928
+  esophagus_recall: 0.9821
+  esophagus_support: 560
+  img_size: 224
+  macro_f1_score: 0.9373
+  mce: 0.1769
+  stomach_f1: 0.9920
+  stomach_precision: 0.9919
+  stomach_recall: 0.9922
+  stomach_support: 2577
+
+Seed 044:
+  auc_pr: 0.9593
+  auc_roc: 0.9976
+  brier_score: 0.0062
+  duodenum_f1: 0.8333
+  duodenum_precision: 0.7353
+  duodenum_recall: 0.9615
+  duodenum_support: 78
+  ece: 0.0593
+  esophagus_f1: 0.9789
+  esophagus_precision: 0.9637
+  esophagus_recall: 0.9946
+  esophagus_support: 560
+  img_size: 224
+  macro_f1_score: 0.9339
+  mce: 0.3977
+  stomach_f1: 0.9894
+  stomach_precision: 0.9976
+  stomach_recall: 0.9814
+  stomach_support: 2577

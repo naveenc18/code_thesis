@@ -1,0 +1,151 @@
+====================================================================================================
+                    MULTI-SEED TRAINING REPORT (UPDATED WITH ALL CLASS METRICS)                     
+====================================================================================================
+
+Date: 2026-06-20 19:05:09
+Output Directory: ./results/final_evaluation_esophagus
+
+EVALUATION SUMMARY
+----------------------------------------------------------------------------------------------------
+Number of seeds: 3
+Seeds evaluated: [42, 43, 44]
+Evaluated checkpoints: 3
+
+AGGREGATED METRICS (Mean ± 95% CI)
+----------------------------------------------------------------------------------------------------
+Metric                                                       Mean            Std                        95% CI
+----------------------------------------------------------------------------------------------------
+auc_pr                                                     0.8174         0.0136              [0.8020, 0.8328]
+auc_roc                                                    0.9370         0.0070              [0.9292, 0.9449]
+brier_score                                                0.0076         0.0008              [0.0067, 0.0084]
+ece                                                        0.0541         0.0115              [0.0410, 0.0671]
+esophagus_barretts_f1                                      0.5488         0.0058              [0.5422, 0.5554]
+esophagus_barretts_precision                               0.5736         0.0457              [0.5219, 0.6253]
+esophagus_barretts_recall                                  0.5317         0.0550              [0.4695, 0.5940]
+esophagus_barretts_support                                42.0000         0.0000            [42.0000, 42.0000]
+esophagus_cancer_f1                                        0.7641         0.0236              [0.7374, 0.7909]
+esophagus_cancer_precision                                 0.9583         0.0722              [0.8767, 1.0400]
+esophagus_cancer_recall                                    0.6364         0.0000              [0.6364, 0.6364]
+esophagus_cancer_support                                  11.0000         0.0000            [11.0000, 11.0000]
+esophagus_inflammation_f1                                  0.7779         0.0106              [0.7658, 0.7899]
+esophagus_inflammation_precision                           0.8223         0.0357              [0.7818, 0.8627]
+esophagus_inflammation_recall                              0.7407         0.0485              [0.6858, 0.7957]
+esophagus_inflammation_support                           180.0000         0.0000          [180.0000, 180.0000]
+esophagus_normal_f1                                        0.8617         0.0031              [0.8582, 0.8653]
+esophagus_normal_precision                                 0.8291         0.0181              [0.8087, 0.8496]
+esophagus_normal_recall                                    0.8978         0.0266              [0.8677, 0.9279]
+esophagus_normal_support                                 287.0000         0.0000          [287.0000, 287.0000]
+esophagus_polyp_f1                                         0.7556         0.0770              [0.6684, 0.8427]
+esophagus_polyp_precision                                  0.7833         0.0289              [0.7507, 0.8160]
+esophagus_polyp_recall                                     0.7333         0.1155              [0.6027, 0.8640]
+esophagus_polyp_support                                    5.0000         0.0000              [5.0000, 5.0000]
+esophagus_varices_f1                                       0.9050         0.0140              [0.8891, 0.9208]
+esophagus_varices_precision                                0.9062         0.0379              [0.8633, 0.9491]
+esophagus_varices_recall                                   0.9048         0.0165              [0.8861, 0.9234]
+esophagus_varices_support                                 35.0000         0.0000            [35.0000, 35.0000]
+img_size                                                 224.0000         0.0000          [224.0000, 224.0000]
+macro_f1_score                                             0.7688         0.0152              [0.7516, 0.7861]
+mce                                                        0.3662         0.0997              [0.2534, 0.4791]
+
+
+INDIVIDUAL SEED RESULTS
+----------------------------------------------------------------------------------------------------
+
+Seed 042:
+  auc_pr: 0.8020
+  auc_roc: 0.9411
+  brier_score: 0.0080
+  ece: 0.0412
+  esophagus_barretts_f1: 0.5556
+  esophagus_barretts_precision: 0.5208
+  esophagus_barretts_recall: 0.5952
+  esophagus_barretts_support: 42
+  esophagus_cancer_f1: 0.7368
+  esophagus_cancer_precision: 0.8750
+  esophagus_cancer_recall: 0.6364
+  esophagus_cancer_support: 11
+  esophagus_inflammation_f1: 0.7729
+  esophagus_inflammation_precision: 0.8239
+  esophagus_inflammation_recall: 0.7278
+  esophagus_inflammation_support: 180
+  esophagus_normal_f1: 0.8634
+  esophagus_normal_precision: 0.8366
+  esophagus_normal_recall: 0.8920
+  esophagus_normal_support: 287
+  esophagus_polyp_f1: 0.6667
+  esophagus_polyp_precision: 0.7500
+  esophagus_polyp_recall: 0.6000
+  esophagus_polyp_support: 5
+  esophagus_varices_f1: 0.9143
+  esophagus_varices_precision: 0.9143
+  esophagus_varices_recall: 0.9143
+  esophagus_varices_support: 35
+  img_size: 224
+  macro_f1_score: 0.7516
+  mce: 0.4802
+
+Seed 043:
+  auc_pr: 0.8224
+  auc_roc: 0.9290
+  brier_score: 0.0080
+  ece: 0.0575
+  esophagus_barretts_f1: 0.5455
+  esophagus_barretts_precision: 0.6000
+  esophagus_barretts_recall: 0.5000
+  esophagus_barretts_support: 42
+  esophagus_cancer_f1: 0.7778
+  esophagus_cancer_precision: 1.0000
+  esophagus_cancer_recall: 0.6364
+  esophagus_cancer_support: 11
+  esophagus_inflammation_f1: 0.7706
+  esophagus_inflammation_precision: 0.8571
+  esophagus_inflammation_recall: 0.7000
+  esophagus_inflammation_support: 180
+  esophagus_normal_f1: 0.8636
+  esophagus_normal_precision: 0.8085
+  esophagus_normal_recall: 0.9268
+  esophagus_normal_support: 287
+  esophagus_polyp_f1: 0.8000
+  esophagus_polyp_precision: 0.8000
+  esophagus_polyp_recall: 0.8000
+  esophagus_polyp_support: 5
+  esophagus_varices_f1: 0.8889
+  esophagus_varices_precision: 0.8649
+  esophagus_varices_recall: 0.9143
+  esophagus_varices_support: 35
+  img_size: 224
+  macro_f1_score: 0.7744
+  mce: 0.3234
+
+Seed 044:
+  auc_pr: 0.8278
+  auc_roc: 0.9410
+  brier_score: 0.0067
+  ece: 0.0635
+  esophagus_barretts_f1: 0.5455
+  esophagus_barretts_precision: 0.6000
+  esophagus_barretts_recall: 0.5000
+  esophagus_barretts_support: 42
+  esophagus_cancer_f1: 0.7778
+  esophagus_cancer_precision: 1.0000
+  esophagus_cancer_recall: 0.6364
+  esophagus_cancer_support: 11
+  esophagus_inflammation_f1: 0.7901
+  esophagus_inflammation_precision: 0.7857
+  esophagus_inflammation_recall: 0.7944
+  esophagus_inflammation_support: 180
+  esophagus_normal_f1: 0.8581
+  esophagus_normal_precision: 0.8423
+  esophagus_normal_recall: 0.8746
+  esophagus_normal_support: 287
+  esophagus_polyp_f1: 0.8000
+  esophagus_polyp_precision: 0.8000
+  esophagus_polyp_recall: 0.8000
+  esophagus_polyp_support: 5
+  esophagus_varices_f1: 0.9118
+  esophagus_varices_precision: 0.9394
+  esophagus_varices_recall: 0.8857
+  esophagus_varices_support: 35
+  img_size: 224
+  macro_f1_score: 0.7805
+  mce: 0.2951

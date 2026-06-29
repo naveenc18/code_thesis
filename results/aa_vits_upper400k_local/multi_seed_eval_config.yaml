@@ -1,0 +1,17 @@
+batch_size: 256
+checkpoints:
+  42: output/train/vits_upper400k_local/seed_042/20260613-111706-vit_small_patch16_224-224/model_best.pth.tar
+  43: output/train/vits_upper400k_local/seed_043/20260613-141458-vit_small_patch16_224-224/model_best.pth.tar
+  44: output/train/vits_upper400k_local/seed_044/20260613-170736-vit_small_patch16_224-224/model_best.pth.tar
+class_map: /home/stud/chandraiah/data_thesis/flatten_data/localization_data_mc20/class_mapping.json
+compute_gradcam: true
+data_dir: /home/stud/chandraiah/data_thesis/flatten_data/localization_data_mc20
+device: cuda
+gradcam_num_samples: 10
+metrics_avg: macro
+model: vit_small_patch16_224
+num_classes: 3
+num_seeds: 3
+results_dir: ./results/vits_upper400k_local
+split: test
+workers: 4

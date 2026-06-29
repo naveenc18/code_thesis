@@ -1,0 +1,136 @@
+================================================================================
+ATTENTION ROLLOUT EXPLAINABILITY ANALYSIS REPORT (Vision Transformer)
+================================================================================
+
+SUMMARY
+--------------------------------------------------------------------------------
+Total samples analyzed: 10
+Visualizations generated: 10
+Image size: (224, 224)
+Patch size: 16
+Number of patches: 197
+
+VISUALIZATIONS
+--------------------------------------------------------------------------------
+
+Sample #64:
+  Predicted class: duodenum
+  Confidence: 97.21%
+  Ground truth: duodenum
+  Result: ✓ CORRECT
+  Output: ./results/final_localization_eval/seed_044_eval/attention_rollout_visualizations/attention_rollout_sample_00064.png
+
+Sample #676:
+  Predicted class: duodenum
+  Confidence: 50.07%
+  Ground truth: stomach
+  Result: ❌ INCORRECT
+  Output: ./results/final_localization_eval/seed_044_eval/attention_rollout_visualizations/attention_rollout_sample_00676.png
+
+Sample #76:
+  Predicted class: stomach
+  Confidence: 51.71%
+  Ground truth: duodenum
+  Result: ❌ INCORRECT
+  Output: ./results/final_localization_eval/seed_044_eval/attention_rollout_visualizations/attention_rollout_sample_00076.png
+
+Sample #688:
+  Predicted class: stomach
+  Confidence: 96.55%
+  Ground truth: stomach
+  Result: ✓ CORRECT
+  Output: ./results/final_localization_eval/seed_044_eval/attention_rollout_visualizations/attention_rollout_sample_00688.png
+
+Sample #208:
+  Predicted class: esophagus
+  Confidence: 57.75%
+  Ground truth: esophagus
+  Result: ✓ CORRECT
+  Output: ./results/final_localization_eval/seed_044_eval/attention_rollout_visualizations/attention_rollout_sample_00208.png
+
+Sample #407:
+  Predicted class: esophagus
+  Confidence: 52.83%
+  Ground truth: esophagus
+  Result: ✓ CORRECT
+  Output: ./results/final_localization_eval/seed_044_eval/attention_rollout_visualizations/attention_rollout_sample_00407.png
+
+Sample #665:
+  Predicted class: stomach
+  Confidence: 47.84%
+  Ground truth: stomach
+  Result: ✓ CORRECT
+  Output: ./results/final_localization_eval/seed_044_eval/attention_rollout_visualizations/attention_rollout_sample_00665.png
+
+Sample #379:
+  Predicted class: esophagus
+  Confidence: 96.87%
+  Ground truth: esophagus
+  Result: ✓ CORRECT
+  Output: ./results/final_localization_eval/seed_044_eval/attention_rollout_visualizations/attention_rollout_sample_00379.png
+
+Sample #700:
+  Predicted class: stomach
+  Confidence: 97.38%
+  Ground truth: stomach
+  Result: ✓ CORRECT
+  Output: ./results/final_localization_eval/seed_044_eval/attention_rollout_visualizations/attention_rollout_sample_00700.png
+
+Sample #734:
+  Predicted class: stomach
+  Confidence: 96.57%
+  Ground truth: stomach
+  Result: ✓ CORRECT
+  Output: ./results/final_localization_eval/seed_044_eval/attention_rollout_visualizations/attention_rollout_sample_00734.png
+
+================================================================================
+ATTENTION ROLLOUT INTERPRETATION GUIDE
+================================================================================
+
+Attention Rollout visualizes how Vision Transformer layers aggregate spatial attention
+across the image. It shows which image patches the model focuses on for classification.
+
+KEY CONCEPTS:
+1. Attention Rollout Process:
+   - Extracts attention weights from each transformer layer
+   - Rolls out attention through layers via matrix multiplication
+   - Aggregates attention heads to get final attention map
+   - Upsamples from patch-space to full image resolution
+
+2. Color Interpretation:
+   - Bright regions (yellow/white): High attention, important for prediction
+   - Dark regions (purple/black): Low attention, less relevant
+   - Uniform/blurry: Model attends broadly without clear focus
+
+CLINICAL VALIDATION:
+1. Interpretability Check:
+   - Do attention maps highlight clinically relevant features?
+   - For endoscopy: lesions, polyps, landmarks, organ walls
+   - For tissue analysis: abnormalities, diagnostic features
+
+2. Focus Quality:
+   - Focused attention: Model has clear decision boundaries
+   - Scattered attention: Model may be using spurious features
+   - Missing regions: Potential blind spots in the model
+
+3. Consistency Analysis:
+   - Same conditions should show similar attention patterns
+   - Indicates the model learned meaningful features
+   - Helps identify failure modes
+
+4. Comparison with Grad-CAM:
+   - Attention Rollout: Naturally interpretable for transformers
+   - Grad-CAM: For CNN models (ResNet, EfficientNet, etc.)
+   - Use the appropriate explainability method for your model architecture
+
+DIAGNOSTIC INSIGHTS:
+- High-confidence correct predictions often show focused attention on true pathology
+- Misclassifications may show attention on irrelevant or artifact regions
+- Low-confidence predictions may show diffuse or conflicting attention patterns
+
+NEXT STEPS:
+- Review attention maps for clinical validity
+- Identify systematic attention failures or biases
+- Use insights to improve training data or model design
+- Cross-validate with other explainability methods
+        

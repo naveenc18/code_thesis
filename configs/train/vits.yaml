@@ -1,0 +1,44 @@
+batch_size: 64
+epochs: 100
+eval_metric: auc_pr_macro
+log_interval: 20
+lr: 0.001
+model: vit_small_patch16_224
+pretrained: true
+pretrained_path: ''
+data_dir: ''
+class_map: ''
+num_classes: 
+output: ''
+repeat_class: [] 
+repeat_factor: [] 
+
+# Weighted CE
+# weighted_loss: true
+# weight_method: 'effective_number'
+# focal_beta: 0.9999
+
+# Focal Loss for class imbalance
+# use_focal_loss: true
+# focal_gamma: 2.0
+# weight_method: 'effective_number'
+# focal_beta: 0.9999
+
+sched: cosine
+center_zoom: 1.28
+crop_pct: 0.8
+scale:
+- 1.0
+- 1.0
+train_split: train
+val_split: val
+warmup_epochs: 10
+workers: 4
+clip_grad: 1.0
+vflip: 0.5
+#crop_mode: 'border'
+#aa: 'v0'
+#layer_decay: 0.8
+#crop_pct: 0.9
+#color_jitter: 0.2
+#reprob: 0.2

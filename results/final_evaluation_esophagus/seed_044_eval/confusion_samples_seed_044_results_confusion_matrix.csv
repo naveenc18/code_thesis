@@ -1,0 +1,7 @@
+,esophagus_barretts,esophagus_cancer,esophagus_inflammation,esophagus_normal,esophagus_polyp,esophagus_varices
+esophagus_barretts,21,0,7,14,0,0
+esophagus_cancer,0,7,4,0,0,0
+esophagus_inflammation,6,0,143,29,1,1
+esophagus_normal,8,0,28,251,0,0
+esophagus_polyp,0,0,0,0,4,1
+esophagus_varices,0,0,0,4,0,31

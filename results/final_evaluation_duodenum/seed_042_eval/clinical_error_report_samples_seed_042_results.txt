@@ -1,0 +1,51 @@
+================================================================================
+CLINICAL ERROR ANALYSIS REPORT
+================================================================================
+Total Classes: 3
+Total Samples: 78
+
+Overall Accuracy: 87.18%
+--------------------------------------------------------------------------------
+
+PER-CLASS PERFORMANCE METRICS:
+--------------------------------------------------------------------------------
+
+Class: duodenum_polyp
+  Sensitivity (Recall):    20.00%  - Detection rate (TP / (TP + FN))
+  Specificity:             97.26%  - Correct rejection rate
+  Precision:               33.33%  - Accuracy when predicting this class
+  False Negatives:             4       - Missed cases (HIGH CLINICAL RISK)
+  False Positives:             2       - Over-detection (unnecessary work)
+  ⚠️  ISSUES: Low sensitivity (20.0%) - missing cases
+
+Class: duodenum_ulcer
+  Sensitivity (Recall):    84.62%  - Detection rate (TP / (TP + FN))
+  Specificity:             90.38%  - Correct rejection rate
+  Precision:               81.48%  - Accuracy when predicting this class
+  False Negatives:             4       - Missed cases (HIGH CLINICAL RISK)
+  False Positives:             5       - Over-detection (unnecessary work)
+
+Class: duodenum_normal
+  Sensitivity (Recall):    95.74%  - Detection rate (TP / (TP + FN))
+  Specificity:             90.32%  - Correct rejection rate
+  Precision:               93.75%  - Accuracy when predicting this class
+  False Negatives:             2       - Missed cases (HIGH CLINICAL RISK)
+  False Positives:             3       - Over-detection (unnecessary work)
+
+--------------------------------------------------------------------------------
+ERROR DISTRIBUTION ANALYSIS:
+--------------------------------------------------------------------------------
+
+Total False Negatives (missed cases):      10  (50.0% of errors)
+Total False Positives (over-diagnosis):    10  (50.0% of errors)
+Total Classification Errors:              20  (0.3% error rate)
+
+--------------------------------------------------------------------------------
+CLASSES REQUIRING ATTENTION (Lowest Sensitivity):
+--------------------------------------------------------------------------------
+
+  • duodenum_polyp                 - Sensitivity: 20.00%, Missed: 4/5
+  • duodenum_ulcer                 - Sensitivity: 84.62%, Missed: 4/26
+  • duodenum_normal                - Sensitivity: 95.74%, Missed: 2/47
+
+================================================================================

@@ -1,0 +1,10 @@
+{
+    "auc_pr": 0.8628,
+    "macro_f1_score": 0.8098,
+    "auc_roc": 0.9947,
+    "ece": 0.0807,
+    "mce": 0.3109,
+    "brier_score": 0.0051,
+    "img_size": 224,
+    "interpolation": "bicubic"
+}

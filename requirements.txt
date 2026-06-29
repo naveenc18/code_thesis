@@ -1,0 +1,29 @@
+# Core deep learning framework
+torch==2.10.0
+torchvision==0.25.0
+
+# Model library (timm — PyTorch Image Models)
+timm==1.0.24
+
+# Scientific computing
+numpy==2.2.6
+pandas==2.3.3
+scikit-learn==1.7.2
+
+# Visualisation
+matplotlib==3.10.8
+seaborn==0.13.2
+pillow==12.1.1
+
+# Computer vision (used for Grad-CAM / explainability)
+opencv-python==4.13.0.92
+
+# Utilities
+tqdm==4.67.3
+python-dotenv==1.2.1
+pyyaml
+
+# Optional: FLOPs / parameter counting (used by efficiency_metrics.py)
+# Install one of the following if profiling is needed:
+# fvcore  (preferred, Meta's library)
+# thop    (alternative)

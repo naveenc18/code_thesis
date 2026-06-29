@@ -1,0 +1,89 @@
+
+╔==============================================================================╗
+║               TWO-STAGE CASCADING EVALUATION PIPELINE                         ║
+╚==============================================================================╝
+
+================================================================================
+LOADING MODELS
+================================================================================
+
+[Stage 1] Localization Model
+✓ Loaded from model_best.pth.tar
+
+[Stage 2] Specialized Disease Models
+✓ Loaded from model_best.pth.tar
+  • stomach      (6 classes)
+✓ Loaded from model_best.pth.tar
+  • esophagus    (6 classes)
+✓ Loaded from model_best.pth.tar
+  • duodenum     (3 classes)
+
+✓ All models loaded successfully
+
+
+================================================================================
+LOADING TEST DATA
+================================================================================
+[duodenum  ]    78 images
+[esophagus ]   560 images
+[stomach   ]  2577 images
+
+Total images loaded: 3215
+Location distribution: [  78  560 2577]
+
+================================================================================
+STAGE 1: LOCATION PREDICTION
+================================================================================
+Accuracy:  0.9872
+Precision: 0.9306
+Recall:    0.9445
+F1-Score:  0.9373
+AUC-ROC:   0.9965
+AUC-PR:    0.9510
+ECE:       0.0676
+
+================================================================================
+STAGE 2: DISEASE PREDICTION (Using Predicted Locations)
+================================================================================
+Accuracy:  0.9428
+Precision: 0.8179
+Recall:    0.7339
+F1-Score:  0.7490
+AUC-ROC:   0.9564
+AUC-PR:    0.7711
+ECE:       0.0608
+
+================================================================================
+GENERATING VISUALIZATIONS
+================================================================================
+Confusion matrix saved to: ./results/final_evaluation_two_stage/seed_043/stage1_localization_confusion_matrix.png
+✓ Stage 1 confusion matrix saved
+Confusion matrix saved to: ./results/final_evaluation_two_stage/seed_043/stage2_disease_confusion_matrix.png
+✓ Stage 2 confusion matrix saved
+Calibration curve saved to: ./results/final_evaluation_two_stage/seed_043/stage1_localization_calibration.png
+✓ Stage 1 calibration curve saved
+Calibration curve saved to: ./results/final_evaluation_two_stage/seed_043/stage2_disease_calibration.png
+✓ Stage 2 calibration curve saved
+Clinical error report saved to: ./results/final_evaluation_two_stage/seed_043/stage1_clinical_error_report.txt
+✓ Stage 1 clinical error report saved
+Clinical error report saved to: ./results/final_evaluation_two_stage/seed_043/stage2_clinical_error_report.txt
+✓ Stage 2 clinical error report saved
+Generating attention rollout visualizations...
+Generating Attention Rollout visualizations for 10 samples...
+Saved Attention Rollout visualization 1/10
+Saved Attention Rollout visualization 2/10
+Saved Attention Rollout visualization 3/10
+Saved Attention Rollout visualization 4/10
+Saved Attention Rollout visualization 5/10
+Saved Attention Rollout visualization 6/10
+Saved Attention Rollout visualization 7/10
+Saved Attention Rollout visualization 8/10
+Saved Attention Rollout visualization 9/10
+Saved Attention Rollout visualization 10/10
+✓ Saved 10 explainability visualizations
+
+✓ Metrics saved to: ./results/final_evaluation_two_stage/seed_043/two_stage_evaluation_metrics.json
+✓ Report saved to: ./results/final_evaluation_two_stage/seed_043/two_stage_evaluation_report.txt
+
+✓ EVALUATION COMPLETE
+

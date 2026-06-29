@@ -1,0 +1,143 @@
+====================================================================================================
+                                     MULTI-SEED TRAINING REPORT                                     
+====================================================================================================
+
+Date: 2026-06-13 20:02:39
+Output Directory: ./results/vits_upper400k_local
+
+TRAINING SUMMARY
+----------------------------------------------------------------------------------------------------
+Number of seeds: 3
+Seeds used: [42, 43, 44]
+Total trainings: 3
+Successful trainings: 3
+
+TRAINING DETAILS
+----------------------------------------------------------------------------------------------------
+  Seed 042: ✓ SUCCESS
+    Checkpoint: output/train/vits_upper400k_local/seed_042/20260613-111706-vit_small_patch16_224-224/model_best.pth.tar
+
+  Seed 043: ✓ SUCCESS
+    Checkpoint: output/train/vits_upper400k_local/seed_043/20260613-141458-vit_small_patch16_224-224/model_best.pth.tar
+
+  Seed 044: ✓ SUCCESS
+    Checkpoint: output/train/vits_upper400k_local/seed_044/20260613-170736-vit_small_patch16_224-224/model_best.pth.tar
+
+
+EVALUATION SUMMARY
+----------------------------------------------------------------------------------------------------
+Evaluated checkpoints: 3
+
+
+AGGREGATED METRICS (Mean ± 95% CI)
+----------------------------------------------------------------------------------------------------
+Metric                                             Mean            Std                        95% CI
+----------------------------------------------------------------------------------------------------
+auc_pr                                           0.7163         0.0089              [0.7062, 0.7263]
+auc_roc                                          0.9453         0.0066              [0.9379, 0.9527]
+brier_score                                      0.0342         0.0023              [0.0316, 0.0368]
+duodenum_f1                                      0.2474         0.0179              [0.2271, 0.2676]
+duodenum_precision                               0.1722         0.0134              [0.1571, 0.1873]
+duodenum_recall                                  0.4530         0.1075              [0.3313, 0.5747]
+duodenum_support                                78.0000         0.0000            [78.0000, 78.0000]
+ece                                              0.0456         0.0079              [0.0366, 0.0545]
+esophagus_f1                                     0.8743         0.0099              [0.8631, 0.8855]
+esophagus_precision                              0.8471         0.0227              [0.8215, 0.8727]
+esophagus_recall                                 0.9036         0.0054              [0.8975, 0.9096]
+esophagus_support                              560.0000         0.0000          [560.0000, 560.0000]
+img_size                                       224.0000         0.0000          [224.0000, 224.0000]
+macro_f1_score                                   0.6865         0.0086              [0.6768, 0.6963]
+mce                                              0.1444         0.1287             [-0.0013, 0.2900]
+stomach_f1                                       0.9379         0.0090              [0.9277, 0.9481]
+stomach_precision                                0.9704         0.0051              [0.9646, 0.9762]
+stomach_recall                                   0.9078         0.0211              [0.8838, 0.9317]
+stomach_support                               2577.0000         0.0000        [2577.0000, 2577.0000]
+
+
+INDIVIDUAL SEED RESULTS
+----------------------------------------------------------------------------------------------------
+
+Seed 042:
+  auc_pr: 0.7136
+  auc_roc: 0.9451
+  brier_score: 0.0316
+  duodenum_f1: 0.2510460251046025
+  duodenum_precision: 0.186335403726708
+  duodenum_recall: 0.3846153846153846
+  duodenum_support: 78
+  ece: 0.0368
+  esophagus_f1: 0.8855633802816901
+  esophagus_precision: 0.8732638888888888
+  esophagus_recall: 0.8982142857142857
+  esophagus_support: 560
+  img_size: 224
+  macro_f1_score: 0.6946
+  mce: 0.0435
+  stomach_f1: 0.9471810089020772
+  stomach_precision: 0.9661016949152542
+  stomach_recall: 0.9289871944121072
+  stomach_support: 2577
+
+Seed 043:
+  auc_pr: 0.709
+  auc_roc: 0.952
+  brier_score: 0.0349
+  duodenum_f1: 0.2631578947368421
+  duodenum_precision: 0.1704545454545454
+  duodenum_recall: 0.5769230769230769
+  duodenum_support: 78
+  ece: 0.0522
+  esophagus_f1: 0.8700854700854701
+  esophagus_precision: 0.8344262295081967
+  esophagus_recall: 0.9089285714285714
+  esophagus_support: 560
+  img_size: 224
+  macro_f1_score: 0.6875
+  mce: 0.1003
+  stomach_f1: 0.9292395282635216
+  stomach_precision: 0.9760785988893635
+  stomach_recall: 0.8866899495537447
+  stomach_support: 2577
+
+Seed 044:
+  auc_pr: 0.7262
+  auc_roc: 0.9389
+  brier_score: 0.036
+  duodenum_f1: 0.2279411764705882
+  duodenum_precision: 0.1597938144329896
+  duodenum_recall: 0.3974358974358974
+  duodenum_support: 78
+  ece: 0.0477
+  esophagus_f1: 0.8671808054841473
+  esophagus_precision: 0.8336079077429983
+  esophagus_recall: 0.9035714285714286
+  esophagus_support: 560
+  img_size: 224
+  macro_f1_score: 0.6775
+  mce: 0.2893
+  stomach_f1: 0.9372871168102584
+  stomach_precision: 0.9689312344656172
+  stomach_recall: 0.9076445479239426
+  stomach_support: 2577
+
+
+ROBUSTNESS ANALYSIS
+----------------------------------------------------------------------------------------------------
+
+The multi-seed evaluation demonstrates model robustness and reproducibility:
+
+1. STABILITY: Low standard deviation indicates consistent learning across random initializations
+2. CONFIDENCE: Confidence intervals provide statistical bounds on expected performance
+3. GENERALIZATION: Variance shows sensitivity to initialization - lower variance = more robust
+
+INTERPRETATION:
+- If std < mean * 0.05: Model is very stable across seeds (robust)
+- If std ~ mean * 0.05-0.10: Model is reasonably stable
+- If std > mean * 0.10: Model shows high sensitivity to initialization (less robust)
+
+RECOMMENDATIONS:
+- Use these confidence intervals in thesis to demonstrate statistical rigor
+- Report: "Model achieves X% accuracy (mean ± CI%) across N seeds"
+- Lower CI ranges strengthen claims about deployment reliability
+        
+====================================================================================================

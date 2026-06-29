@@ -1,0 +1,4 @@
+,duodenum_normal,duodenum_polyp,duodenum_ulcer
+duodenum_normal,46,1,0
+duodenum_polyp,1,1,3
+duodenum_ulcer,1,0,25

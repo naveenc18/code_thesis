@@ -1,0 +1,83 @@
+2026-06-20 17:52:44,054 - __main__ - INFO - 
+====================================================================================================
+2026-06-20 17:52:44,054 - __main__ - INFO -                                    MULTI-SEED TRAINING FRAMEWORK                                    
+2026-06-20 17:52:44,054 - __main__ - INFO - ====================================================================================================
+
+2026-06-20 17:52:44,058 - __main__ - INFO - Loaded training config from: configs/train/thesis_vits_gastro5m.yaml
+2026-06-20 17:52:44,058 - __main__ - INFO - Model: vit_small_patch16_224
+2026-06-20 17:52:44,058 - __main__ - INFO - Epochs: 40
+2026-06-20 17:52:44,058 - __main__ - INFO - Batch size: 64
+
+2026-06-20 17:52:44,058 - __main__ - INFO - Training with 3 seeds: [42, 43, 44]
+2026-06-20 17:52:44,058 - __main__ - INFO - Evaluation split: test
+2026-06-20 17:52:44,058 - __main__ - INFO - Explainability: enabled (10 samples/seed)
+2026-06-20 17:52:44,058 - __main__ - INFO - Eval timeout per seed: 7200s
+
+2026-06-20 17:52:44,058 - __main__ - INFO - 
+====================================================================================================
+2026-06-20 17:52:44,058 - __main__ - INFO -                                          PHASE 1: TRAINING                                          
+2026-06-20 17:52:44,058 - __main__ - INFO - ====================================================================================================
+
+2026-06-20 17:52:44,062 - __main__ - INFO - 
+================================================================================
+2026-06-20 17:52:44,062 - __main__ - INFO - Running TRAINING with seed 042 on device cuda:0
+2026-06-20 17:52:44,062 - __main__ - INFO - Output directory: output/final_trained_models/vits_gastro5m_mc20/seed_042
+2026-06-20 17:52:44,062 - __main__ - INFO - Config file: ./results/final_vits_gastro5m_mc20/seed_042_training/train_seed_42.yaml
+2026-06-20 17:52:44,062 - __main__ - INFO - Command: /autofs/stud/chandraiah/code_thesis/thesis_model_training_pipeline/.env/bin/python3 train.py --config ./results/final_vits_gastro5m_mc20/seed_042_training/train_seed_42.yaml --device cuda:0
+2026-06-20 17:52:44,062 - __main__ - INFO - ================================================================================
+
+2026-06-20 19:28:32,399 - __main__ - INFO - ✓ Training succeeded for seed 042
+2026-06-20 19:28:32,403 - __main__ - INFO -   Best checkpoint: output/final_trained_models/vits_gastro5m_mc20/seed_042/20260620-175301-vit_small_patch16_224-224/model_best.pth.tar
+2026-06-20 19:28:32,408 - __main__ - INFO - 
+================================================================================
+2026-06-20 19:28:32,409 - __main__ - INFO - Running TRAINING with seed 043 on device cuda:0
+2026-06-20 19:28:32,409 - __main__ - INFO - Output directory: output/final_trained_models/vits_gastro5m_mc20/seed_043
+2026-06-20 19:28:32,409 - __main__ - INFO - Config file: ./results/final_vits_gastro5m_mc20/seed_043_training/train_seed_43.yaml
+2026-06-20 19:28:32,409 - __main__ - INFO - Command: /autofs/stud/chandraiah/code_thesis/thesis_model_training_pipeline/.env/bin/python3 train.py --config ./results/final_vits_gastro5m_mc20/seed_043_training/train_seed_43.yaml --device cuda:0
+2026-06-20 19:28:32,409 - __main__ - INFO - ================================================================================
+
+2026-06-20 21:06:15,054 - __main__ - INFO - ✓ Training succeeded for seed 043
+2026-06-20 21:06:15,057 - __main__ - INFO -   Best checkpoint: output/final_trained_models/vits_gastro5m_mc20/seed_043/20260620-192850-vit_small_patch16_224-224/model_best.pth.tar
+2026-06-20 21:06:15,062 - __main__ - INFO - 
+================================================================================
+2026-06-20 21:06:15,062 - __main__ - INFO - Running TRAINING with seed 044 on device cuda:0
+2026-06-20 21:06:15,062 - __main__ - INFO - Output directory: output/final_trained_models/vits_gastro5m_mc20/seed_044
+2026-06-20 21:06:15,062 - __main__ - INFO - Config file: ./results/final_vits_gastro5m_mc20/seed_044_training/train_seed_44.yaml
+2026-06-20 21:06:15,062 - __main__ - INFO - Command: /autofs/stud/chandraiah/code_thesis/thesis_model_training_pipeline/.env/bin/python3 train.py --config ./results/final_vits_gastro5m_mc20/seed_044_training/train_seed_44.yaml --device cuda:0
+2026-06-20 21:06:15,062 - __main__ - INFO - ================================================================================
+
+2026-06-20 22:43:01,808 - __main__ - INFO - ✓ Training succeeded for seed 044
+2026-06-20 22:43:01,813 - __main__ - INFO -   Best checkpoint: output/final_trained_models/vits_gastro5m_mc20/seed_044/20260620-210621-vit_small_patch16_224-224/model_best.pth.tar
+2026-06-20 22:43:01,813 - __main__ - INFO - 
+====================================================================================================
+2026-06-20 22:43:01,813 - __main__ - INFO - TRAINING PHASE COMPLETE: 3/3 successful
+2026-06-20 22:43:01,813 - __main__ - INFO - ====================================================================================================
+
+2026-06-20 22:43:01,813 - __main__ - INFO - 
+====================================================================================================
+2026-06-20 22:43:01,813 - __main__ - INFO -                                         PHASE 2: EVALUATION                                         
+2026-06-20 22:43:01,813 - __main__ - INFO - ====================================================================================================
+
+2026-06-20 22:43:01,813 - __main__ - INFO - 
+================================================================================
+2026-06-20 22:43:01,813 - __main__ - INFO - Running EVALUATION on all trained checkpoints
+2026-06-20 22:43:01,813 - __main__ - INFO - ================================================================================
+
+2026-06-20 22:43:01,818 - __main__ - INFO - 
+Validating seed 042: output/final_trained_models/vits_gastro5m_mc20/seed_042/20260620-175301-vit_small_patch16_224-224/model_best.pth.tar
+2026-06-20 22:43:46,556 - __main__ - INFO - ✓ Validation succeeded for seed 042
+2026-06-20 22:43:46,557 - __main__ - INFO - 
+Validating seed 043: output/final_trained_models/vits_gastro5m_mc20/seed_043/20260620-192850-vit_small_patch16_224-224/model_best.pth.tar
+2026-06-20 22:44:17,912 - __main__ - INFO - ✓ Validation succeeded for seed 043
+2026-06-20 22:44:17,913 - __main__ - INFO - 
+Validating seed 044: output/final_trained_models/vits_gastro5m_mc20/seed_044/20260620-210621-vit_small_patch16_224-224/model_best.pth.tar
+2026-06-20 22:44:49,921 - __main__ - INFO - ✓ Validation succeeded for seed 044
+2026-06-20 22:44:49,926 - __main__ - INFO - Aggregated metrics saved to: ./results/final_vits_gastro5m_mc20/multi_seed_aggregated_metrics.json
+2026-06-20 22:44:49,928 - __main__ - INFO - 
+Training report saved to: ./results/final_vits_gastro5m_mc20/multi_seed_training_report.txt
+2026-06-20 22:44:49,928 - __main__ - INFO - 
+====================================================================================================
+2026-06-20 22:44:49,928 - __main__ - INFO -                                     MULTI-SEED TRAINING COMPLETE                                    
+2026-06-20 22:44:49,928 - __main__ - INFO -                         Results saved to: ./results/final_vits_gastro5m_mc20                        
+2026-06-20 22:44:49,928 - __main__ - INFO - ====================================================================================================
+

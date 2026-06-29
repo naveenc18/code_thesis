@@ -1,0 +1,76 @@
+================================================================================
+CLINICAL ERROR ANALYSIS REPORT
+================================================================================
+Total Classes: 6
+Total Samples: 2577
+
+Overall Accuracy: 98.21%
+--------------------------------------------------------------------------------
+
+PER-CLASS PERFORMANCE METRICS:
+--------------------------------------------------------------------------------
+
+Class: stomach_cancer
+  Sensitivity (Recall):    55.56%  - Detection rate (TP / (TP + FN))
+  Specificity:             99.88%  - Correct rejection rate
+  Precision:               76.92%  - Accuracy when predicting this class
+  False Negatives:             8       - Missed cases (HIGH CLINICAL RISK)
+  False Positives:             3       - Over-detection (unnecessary work)
+  ⚠️  ISSUES: Low sensitivity (55.6%) - missing cases, High FN count (8) - many missed cases
+
+Class: stomach_ulcer
+  Sensitivity (Recall):    76.19%  - Detection rate (TP / (TP + FN))
+  Specificity:             99.53%  - Correct rejection rate
+  Precision:               72.73%  - Accuracy when predicting this class
+  False Negatives:            10       - Missed cases (HIGH CLINICAL RISK)
+  False Positives:            12       - Over-detection (unnecessary work)
+  ⚠️  ISSUES: Low sensitivity (76.2%) - missing cases, High FN count (10) - many missed cases, High FP count (12) - over-diagnosis
+
+Class: stomach_polyp
+  Sensitivity (Recall):    78.43%  - Detection rate (TP / (TP + FN))
+  Specificity:             99.49%  - Correct rejection rate
+  Precision:               75.47%  - Accuracy when predicting this class
+  False Negatives:            11       - Missed cases (HIGH CLINICAL RISK)
+  False Positives:            13       - Over-detection (unnecessary work)
+  ⚠️  ISSUES: Low sensitivity (78.4%) - missing cases, High FN count (11) - many missed cases, High FP count (13) - over-diagnosis
+
+Class: stomach_varices
+  Sensitivity (Recall):    81.25%  - Detection rate (TP / (TP + FN))
+  Specificity:             99.96%  - Correct rejection rate
+  Precision:               92.86%  - Accuracy when predicting this class
+  False Negatives:             3       - Missed cases (HIGH CLINICAL RISK)
+  False Positives:             1       - Over-detection (unnecessary work)
+
+Class: stomach_inflammation
+  Sensitivity (Recall):    83.67%  - Detection rate (TP / (TP + FN))
+  Specificity:             99.68%  - Correct rejection rate
+  Precision:               83.67%  - Accuracy when predicting this class
+  False Negatives:             8       - Missed cases (HIGH CLINICAL RISK)
+  False Positives:             8       - Over-detection (unnecessary work)
+  ⚠️  ISSUES: High FN count (8) - many missed cases
+
+Class: stomach_normal
+  Sensitivity (Recall):    99.75%  - Detection rate (TP / (TP + FN))
+  Specificity:             94.89%  - Correct rejection rate
+  Precision:               99.63%  - Accuracy when predicting this class
+  False Negatives:             6       - Missed cases (HIGH CLINICAL RISK)
+  False Positives:             9       - Over-detection (unnecessary work)
+  ⚠️  ISSUES: High FN count (6) - many missed cases
+
+--------------------------------------------------------------------------------
+ERROR DISTRIBUTION ANALYSIS:
+--------------------------------------------------------------------------------
+
+Total False Negatives (missed cases):      46  (50.0% of errors)
+Total False Positives (over-diagnosis):    46  (50.0% of errors)
+Total Classification Errors:              92  (0.0% error rate)
+
+--------------------------------------------------------------------------------
+CLASSES REQUIRING ATTENTION (Lowest Sensitivity):
+--------------------------------------------------------------------------------
+
+  • stomach_cancer                 - Sensitivity: 55.56%, Missed: 8/18
+  • stomach_ulcer                  - Sensitivity: 76.19%, Missed: 10/42
+  • stomach_polyp                  - Sensitivity: 78.43%, Missed: 11/51
+
+================================================================================

@@ -1,0 +1,31 @@
+batch_size: 64
+center_zoom: 1.28
+class_map: /home/stud/chandraiah/data_thesis/flatten_data/localization_data_mc20/class_mapping.json
+clip_grad: 1.0
+crop_pct: 0.8
+data_dir: /home/stud/chandraiah/data_thesis/flatten_data/localization_data_mc20
+epochs: 100
+eval_metric: auc_pr_macro
+log_interval: 20
+lr: 0.001
+model: vit_small_patch16_224
+num_classes: 3
+output: output/train/vits_upper400k_local/seed_043
+pretrained: true
+pretrained_path: /home/stud/chandraiah/models/custom_weights/dinov3-vits16-pretrain-upperGI400k.pth
+repeat_class:
+- 0
+- 1
+repeat_factor:
+- 25
+- 4
+scale:
+- 1.0
+- 1.0
+sched: cosine
+seed: 43
+train_split: train
+val_split: val
+vflip: 0.5
+warmup_epochs: 10
+workers: 4

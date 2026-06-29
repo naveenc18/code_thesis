@@ -1,0 +1,374 @@
+{
+  "auc_roc": {
+    "mean": 0.9370333333333334,
+    "std": 0.006957250414735187,
+    "ci_lower": 0.9291604633497901,
+    "ci_upper": 0.9449062033168767,
+    "n_seeds": 3,
+    "individual_values": [
+      0.9411,
+      0.929,
+      0.941
+    ]
+  },
+  "esophagus_barretts_support": {
+    "mean": 42.0,
+    "std": 0.0,
+    "ci_lower": 42.0,
+    "ci_upper": 42.0,
+    "n_seeds": 3,
+    "individual_values": [
+      42.0,
+      42.0,
+      42.0
+    ]
+  },
+  "esophagus_varices_recall": {
+    "mean": 0.9047619047619048,
+    "std": 0.016495721976846518,
+    "ci_lower": 0.886095238095238,
+    "ci_upper": 0.9234285714285715,
+    "n_seeds": 3,
+    "individual_values": [
+      0.9142857142857144,
+      0.9142857142857144,
+      0.8857142857142857
+    ]
+  },
+  "auc_pr": {
+    "mean": 0.8174,
+    "std": 0.013607350954539212,
+    "ci_lower": 0.8020018328363406,
+    "ci_upper": 0.8327981671636594,
+    "n_seeds": 3,
+    "individual_values": [
+      0.802,
+      0.8224,
+      0.8278
+    ]
+  },
+  "esophagus_varices_support": {
+    "mean": 35.0,
+    "std": 0.0,
+    "ci_lower": 35.0,
+    "ci_upper": 35.0,
+    "n_seeds": 3,
+    "individual_values": [
+      35.0,
+      35.0,
+      35.0
+    ]
+  },
+  "esophagus_barretts_precision": {
+    "mean": 0.5736111111111111,
+    "std": 0.04570689631084534,
+    "ci_lower": 0.5218888888888888,
+    "ci_upper": 0.6253333333333333,
+    "n_seeds": 3,
+    "individual_values": [
+      0.5208333333333334,
+      0.6,
+      0.6
+    ]
+  },
+  "esophagus_polyp_precision": {
+    "mean": 0.7833333333333333,
+    "std": 0.028867513459481315,
+    "ci_lower": 0.7506666666666666,
+    "ci_upper": 0.8160000000000001,
+    "n_seeds": 3,
+    "individual_values": [
+      0.75,
+      0.8,
+      0.8
+    ]
+  },
+  "img_size": {
+    "mean": 224.0,
+    "std": 0.0,
+    "ci_lower": 224.0,
+    "ci_upper": 224.0,
+    "n_seeds": 3,
+    "individual_values": [
+      224.0,
+      224.0,
+      224.0
+    ]
+  },
+  "mce": {
+    "mean": 0.36623333333333336,
+    "std": 0.0997071879722487,
+    "ci_lower": 0.25340402857413324,
+    "ci_upper": 0.47906263809253347,
+    "n_seeds": 3,
+    "individual_values": [
+      0.4802,
+      0.3234,
+      0.2951
+    ]
+  },
+  "esophagus_cancer_precision": {
+    "mean": 0.9583333333333334,
+    "std": 0.07216878364870323,
+    "ci_lower": 0.8766666666666667,
+    "ci_upper": 1.04,
+    "n_seeds": 3,
+    "individual_values": [
+      0.875,
+      1.0,
+      1.0
+    ]
+  },
+  "esophagus_cancer_f1": {
+    "mean": 0.7641325536062378,
+    "std": 0.023634221545774183,
+    "ci_lower": 0.7373879142300194,
+    "ci_upper": 0.7908771929824562,
+    "n_seeds": 3,
+    "individual_values": [
+      0.7368421052631579,
+      0.7777777777777778,
+      0.7777777777777778
+    ]
+  },
+  "esophagus_polyp_support": {
+    "mean": 5.0,
+    "std": 0.0,
+    "ci_lower": 5.0,
+    "ci_upper": 5.0,
+    "n_seeds": 3,
+    "individual_values": [
+      5.0,
+      5.0,
+      5.0
+    ]
+  },
+  "esophagus_barretts_recall": {
+    "mean": 0.5317460317460317,
+    "std": 0.05498573992282149,
+    "ci_lower": 0.4695238095238095,
+    "ci_upper": 0.5939682539682539,
+    "n_seeds": 3,
+    "individual_values": [
+      0.5952380952380952,
+      0.5,
+      0.5
+    ]
+  },
+  "esophagus_normal_precision": {
+    "mean": 0.8291312748940153,
+    "std": 0.01808245599466206,
+    "ci_lower": 0.808669049655205,
+    "ci_upper": 0.8495935001328255,
+    "n_seeds": 3,
+    "individual_values": [
+      0.8366013071895425,
+      0.8085106382978723,
+      0.8422818791946308
+    ]
+  },
+  "esophagus_polyp_recall": {
+    "mean": 0.7333333333333334,
+    "std": 0.11547005383792519,
+    "ci_lower": 0.6026666666666667,
+    "ci_upper": 0.8640000000000001,
+    "n_seeds": 3,
+    "individual_values": [
+      0.6,
+      0.8,
+      0.8
+    ]
+  },
+  "esophagus_varices_f1": {
+    "mean": 0.9049797696856521,
+    "std": 0.013992005019088084,
+    "ci_lower": 0.8891463254716768,
+    "ci_upper": 0.9208132138996273,
+    "n_seeds": 3,
+    "individual_values": [
+      0.9142857142857144,
+      0.8888888888888888,
+      0.9117647058823528
+    ]
+  },
+  "esophagus_barretts_f1": {
+    "mean": 0.5488215488215488,
+    "std": 0.005831820900905348,
+    "ci_lower": 0.5422222222222222,
+    "ci_upper": 0.5554208754208754,
+    "n_seeds": 3,
+    "individual_values": [
+      0.5555555555555556,
+      0.5454545454545454,
+      0.5454545454545454
+    ]
+  },
+  "esophagus_cancer_support": {
+    "mean": 11.0,
+    "std": 0.0,
+    "ci_lower": 11.0,
+    "ci_upper": 11.0,
+    "n_seeds": 3,
+    "individual_values": [
+      11.0,
+      11.0,
+      11.0
+    ]
+  },
+  "brier_score": {
+    "mean": 0.007566666666666667,
+    "std": 0.0007505553499465135,
+    "ci_lower": 0.006717333333333334,
+    "ci_upper": 0.008416,
+    "n_seeds": 3,
+    "individual_values": [
+      0.008,
+      0.008,
+      0.0067
+    ]
+  },
+  "macro_f1_score": {
+    "mean": 0.7688333333333333,
+    "std": 0.015232968631666387,
+    "ci_lower": 0.7515956065948358,
+    "ci_upper": 0.7860710600718307,
+    "n_seeds": 3,
+    "individual_values": [
+      0.7516,
+      0.7744,
+      0.7805
+    ]
+  },
+  "esophagus_cancer_recall": {
+    "mean": 0.6363636363636364,
+    "std": 0.0,
+    "ci_lower": 0.6363636363636364,
+    "ci_upper": 0.6363636363636364,
+    "n_seeds": 3,
+    "individual_values": [
+      0.6363636363636364,
+      0.6363636363636364,
+      0.6363636363636364
+    ]
+  },
+  "esophagus_inflammation_f1": {
+    "mean": 0.7778529357952668,
+    "std": 0.010625605442453482,
+    "ci_lower": 0.7658289313167604,
+    "ci_upper": 0.7898769402737732,
+    "n_seeds": 3,
+    "individual_values": [
+      0.7728613569321534,
+      0.7706422018348624,
+      0.7900552486187845
+    ]
+  },
+  "esophagus_inflammation_support": {
+    "mean": 180.0,
+    "std": 0.0,
+    "ci_lower": 180.0,
+    "ci_upper": 180.0,
+    "n_seeds": 3,
+    "individual_values": [
+      180.0,
+      180.0,
+      180.0
+    ]
+  },
+  "esophagus_normal_f1": {
+    "mean": 0.8617208099501523,
+    "std": 0.0031208077107568815,
+    "ci_lower": 0.858189283573239,
+    "ci_upper": 0.8652523363270657,
+    "n_seeds": 3,
+    "individual_values": [
+      0.863406408094435,
+      0.8636363636363636,
+      0.8581196581196581
+    ]
+  },
+  "esophagus_polyp_f1": {
+    "mean": 0.7555555555555555,
+    "std": 0.07698003589195015,
+    "ci_lower": 0.6684444444444444,
+    "ci_upper": 0.8426666666666667,
+    "n_seeds": 3,
+    "individual_values": [
+      0.6666666666666666,
+      0.8,
+      0.8
+    ]
+  },
+  "esophagus_inflammation_recall": {
+    "mean": 0.7407407407407406,
+    "std": 0.048538305266967244,
+    "ci_lower": 0.6858144776614328,
+    "ci_upper": 0.7956670038200484,
+    "n_seeds": 3,
+    "individual_values": [
+      0.7277777777777777,
+      0.7,
+      0.7944444444444444
+    ]
+  },
+  "ece": {
+    "mean": 0.05406666666666667,
+    "std": 0.011539641819975755,
+    "ci_lower": 0.04100833265688154,
+    "ci_upper": 0.06712500067645182,
+    "n_seeds": 3,
+    "individual_values": [
+      0.0412,
+      0.0575,
+      0.0635
+    ]
+  },
+  "esophagus_inflammation_precision": {
+    "mean": 0.822252171308775,
+    "std": 0.0357427636644069,
+    "ci_lower": 0.7818054266312511,
+    "ci_upper": 0.862698915986299,
+    "n_seeds": 3,
+    "individual_values": [
+      0.8238993710691824,
+      0.8571428571428571,
+      0.7857142857142857
+    ]
+  },
+  "esophagus_normal_support": {
+    "mean": 287.0,
+    "std": 0.0,
+    "ci_lower": 287.0,
+    "ci_upper": 287.0,
+    "n_seeds": 3,
+    "individual_values": [
+      287.0,
+      287.0,
+      287.0
+    ]
+  },
+  "esophagus_normal_recall": {
+    "mean": 0.8977932636469222,
+    "std": 0.026611937833657617,
+    "ci_lower": 0.8676790210819594,
+    "ci_upper": 0.9279075062118851,
+    "n_seeds": 3,
+    "individual_values": [
+      0.89198606271777,
+      0.926829268292683,
+      0.8745644599303136
+    ]
+  },
+  "esophagus_varices_precision": {
+    "mean": 0.9061815061815063,
+    "std": 0.037919709641389944,
+    "ci_lower": 0.8632713152261704,
+    "ci_upper": 0.9490916971368422,
+    "n_seeds": 3,
+    "individual_values": [
+      0.9142857142857144,
+      0.8648648648648649,
+      0.9393939393939394
+    ]
+  }
+}

@@ -1,0 +1,155 @@
+================================================================================
+CLINICAL ERROR ANALYSIS REPORT
+================================================================================
+Total Classes: 16
+Total Samples: 3273
+
+Overall Accuracy: 93.16%
+--------------------------------------------------------------------------------
+
+PER-CLASS PERFORMANCE METRICS:
+--------------------------------------------------------------------------------
+
+Class: esophagus_polyp
+  Sensitivity (Recall):    0.00%  - Detection rate (TP / (TP + FN))
+  Specificity:             100.00%  - Correct rejection rate
+  Precision:               0.00%  - Accuracy when predicting this class
+  False Negatives:             5       - Missed cases (HIGH CLINICAL RISK)
+  False Positives:             0       - Over-detection (unnecessary work)
+  ⚠️  ISSUES: Low sensitivity (0.0%) - missing cases
+
+Class: stomach_cancer
+  Sensitivity (Recall):    38.89%  - Detection rate (TP / (TP + FN))
+  Specificity:             99.94%  - Correct rejection rate
+  Precision:               77.78%  - Accuracy when predicting this class
+  False Negatives:            11       - Missed cases (HIGH CLINICAL RISK)
+  False Positives:             2       - Over-detection (unnecessary work)
+  ⚠️  ISSUES: Low sensitivity (38.9%) - missing cases, High FN count (11) - many missed cases
+
+Class: esophagus_barretts
+  Sensitivity (Recall):    52.38%  - Detection rate (TP / (TP + FN))
+  Specificity:             99.57%  - Correct rejection rate
+  Precision:               61.11%  - Accuracy when predicting this class
+  False Negatives:            20       - Missed cases (HIGH CLINICAL RISK)
+  False Positives:            14       - Over-detection (unnecessary work)
+  ⚠️  ISSUES: Low sensitivity (52.4%) - missing cases, High FN count (20) - many missed cases, High FP count (14) - over-diagnosis
+
+Class: duodenum_polyp
+  Sensitivity (Recall):    60.00%  - Detection rate (TP / (TP + FN))
+  Specificity:             100.00%  - Correct rejection rate
+  Precision:               100.00%  - Accuracy when predicting this class
+  False Negatives:             2       - Missed cases (HIGH CLINICAL RISK)
+  False Positives:             0       - Over-detection (unnecessary work)
+  ⚠️  ISSUES: Low sensitivity (60.0%) - missing cases
+
+Class: duodenum_ulcer
+  Sensitivity (Recall):    61.54%  - Detection rate (TP / (TP + FN))
+  Specificity:             99.54%  - Correct rejection rate
+  Precision:               51.61%  - Accuracy when predicting this class
+  False Negatives:            10       - Missed cases (HIGH CLINICAL RISK)
+  False Positives:            15       - Over-detection (unnecessary work)
+  ⚠️  ISSUES: Low sensitivity (61.5%) - missing cases, High FN count (10) - many missed cases, High FP count (15) - over-diagnosis
+
+Class: stomach_inflammation
+  Sensitivity (Recall):    63.27%  - Detection rate (TP / (TP + FN))
+  Specificity:             99.69%  - Correct rejection rate
+  Precision:               75.61%  - Accuracy when predicting this class
+  False Negatives:            18       - Missed cases (HIGH CLINICAL RISK)
+  False Positives:            10       - Over-detection (unnecessary work)
+  ⚠️  ISSUES: Low sensitivity (63.3%) - missing cases, High FN count (18) - many missed cases
+
+Class: stomach_ulcer
+  Sensitivity (Recall):    64.29%  - Detection rate (TP / (TP + FN))
+  Specificity:             99.16%  - Correct rejection rate
+  Precision:               50.00%  - Accuracy when predicting this class
+  False Negatives:            15       - Missed cases (HIGH CLINICAL RISK)
+  False Positives:            27       - Over-detection (unnecessary work)
+  ⚠️  ISSUES: Low sensitivity (64.3%) - missing cases, High FN count (15) - many missed cases, High FP count (27) - over-diagnosis
+
+Class: lumen_blood
+  Sensitivity (Recall):    65.52%  - Detection rate (TP / (TP + FN))
+  Specificity:             99.84%  - Correct rejection rate
+  Precision:               88.37%  - Accuracy when predicting this class
+  False Negatives:            20       - Missed cases (HIGH CLINICAL RISK)
+  False Positives:             5       - Over-detection (unnecessary work)
+  ⚠️  ISSUES: Low sensitivity (65.5%) - missing cases, High FN count (20) - many missed cases
+
+Class: stomach_polyp
+  Sensitivity (Recall):    72.55%  - Detection rate (TP / (TP + FN))
+  Specificity:             99.60%  - Correct rejection rate
+  Precision:               74.00%  - Accuracy when predicting this class
+  False Negatives:            14       - Missed cases (HIGH CLINICAL RISK)
+  False Positives:            13       - Over-detection (unnecessary work)
+  ⚠️  ISSUES: Low sensitivity (72.5%) - missing cases, High FN count (14) - many missed cases, High FP count (13) - over-diagnosis
+
+Class: esophagus_cancer
+  Sensitivity (Recall):    72.73%  - Detection rate (TP / (TP + FN))
+  Specificity:             99.69%  - Correct rejection rate
+  Precision:               44.44%  - Accuracy when predicting this class
+  False Negatives:             3       - Missed cases (HIGH CLINICAL RISK)
+  False Positives:            10       - Over-detection (unnecessary work)
+  ⚠️  ISSUES: Low sensitivity (72.7%) - missing cases
+
+Class: esophagus_inflammation
+  Sensitivity (Recall):    73.89%  - Detection rate (TP / (TP + FN))
+  Specificity:             98.84%  - Correct rejection rate
+  Precision:               78.70%  - Accuracy when predicting this class
+  False Negatives:            47       - Missed cases (HIGH CLINICAL RISK)
+  False Positives:            36       - Over-detection (unnecessary work)
+  ⚠️  ISSUES: Low sensitivity (73.9%) - missing cases, High FN count (47) - many missed cases, High FP count (36) - over-diagnosis
+
+Class: duodenum_normal
+  Sensitivity (Recall):    82.98%  - Detection rate (TP / (TP + FN))
+  Specificity:             99.69%  - Correct rejection rate
+  Precision:               79.59%  - Accuracy when predicting this class
+  False Negatives:             8       - Missed cases (HIGH CLINICAL RISK)
+  False Positives:            10       - Over-detection (unnecessary work)
+  ⚠️  ISSUES: High FN count (8) - many missed cases
+
+Class: esophagus_normal
+  Sensitivity (Recall):    90.24%  - Detection rate (TP / (TP + FN))
+  Specificity:             98.19%  - Correct rejection rate
+  Precision:               82.75%  - Accuracy when predicting this class
+  False Negatives:            28       - Missed cases (HIGH CLINICAL RISK)
+  False Positives:            54       - Over-detection (unnecessary work)
+  ⚠️  ISSUES: High FN count (28) - many missed cases, High FP count (54) - over-diagnosis
+
+Class: esophagus_varices
+  Sensitivity (Recall):    91.43%  - Detection rate (TP / (TP + FN))
+  Specificity:             99.91%  - Correct rejection rate
+  Precision:               91.43%  - Accuracy when predicting this class
+  False Negatives:             3       - Missed cases (HIGH CLINICAL RISK)
+  False Positives:             3       - Over-detection (unnecessary work)
+
+Class: stomach_varices
+  Sensitivity (Recall):    93.75%  - Detection rate (TP / (TP + FN))
+  Specificity:             99.91%  - Correct rejection rate
+  Precision:               83.33%  - Accuracy when predicting this class
+  False Negatives:             1       - Missed cases (HIGH CLINICAL RISK)
+  False Positives:             3       - Over-detection (unnecessary work)
+
+Class: stomach_normal
+  Sensitivity (Recall):    99.21%  - Detection rate (TP / (TP + FN))
+  Specificity:             97.48%  - Correct rejection rate
+  Precision:               99.08%  - Accuracy when predicting this class
+  False Negatives:            19       - Missed cases (HIGH CLINICAL RISK)
+  False Positives:            22       - Over-detection (unnecessary work)
+  ⚠️  ISSUES: High FN count (19) - many missed cases, High FP count (22) - over-diagnosis
+
+--------------------------------------------------------------------------------
+ERROR DISTRIBUTION ANALYSIS:
+--------------------------------------------------------------------------------
+
+Total False Negatives (missed cases):     224  (50.0% of errors)
+Total False Positives (over-diagnosis):   224  (50.0% of errors)
+Total Classification Errors:             448  (0.1% error rate)
+
+--------------------------------------------------------------------------------
+CLASSES REQUIRING ATTENTION (Lowest Sensitivity):
+--------------------------------------------------------------------------------
+
+  • esophagus_polyp                - Sensitivity: 0.00%, Missed: 5/5
+  • stomach_cancer                 - Sensitivity: 38.89%, Missed: 11/18
+  • esophagus_barretts             - Sensitivity: 52.38%, Missed: 20/42
+
+================================================================================

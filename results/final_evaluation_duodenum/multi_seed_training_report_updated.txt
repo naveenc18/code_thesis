@@ -1,0 +1,103 @@
+====================================================================================================
+                    MULTI-SEED TRAINING REPORT (UPDATED WITH ALL CLASS METRICS)                     
+====================================================================================================
+
+Date: 2026-06-20 19:07:22
+Output Directory: ./results/final_evaluation_duodenum
+
+EVALUATION SUMMARY
+----------------------------------------------------------------------------------------------------
+Number of seeds: 3
+Seeds evaluated: [42, 43, 44]
+Evaluated checkpoints: 3
+
+AGGREGATED METRICS (Mean ± 95% CI)
+----------------------------------------------------------------------------------------------------
+Metric                                                       Mean            Std                        95% CI
+----------------------------------------------------------------------------------------------------
+auc_pr                                                     0.8297         0.1042              [0.7117, 0.9476]
+auc_roc                                                    0.9642         0.0393              [0.9197, 1.0087]
+brier_score                                                0.0471         0.0125              [0.0330, 0.0612]
+duodenum_normal_f1                                         0.9684         0.0211              [0.9446, 0.9922]
+duodenum_normal_precision                                  0.9583         0.0208              [0.9348, 0.9819]
+duodenum_normal_recall                                     0.9787         0.0213              [0.9546, 1.0028]
+duodenum_normal_support                                   47.0000         0.0000            [47.0000, 47.0000]
+duodenum_polyp_f1                                          0.2897         0.0418              [0.2424, 0.3370]
+duodenum_polyp_precision                                   0.6111         0.3469              [0.2185, 1.0037]
+duodenum_polyp_recall                                      0.2000         0.0000              [0.2000, 0.2000]
+duodenum_polyp_support                                     5.0000         0.0000              [5.0000, 5.0000]
+duodenum_ulcer_f1                                          0.8884         0.0511              [0.8306, 0.9462]
+duodenum_ulcer_precision                                   0.8566         0.0393              [0.8121, 0.9011]
+duodenum_ulcer_recall                                      0.9231         0.0666              [0.8477, 0.9985]
+duodenum_ulcer_support                                    26.0000         0.0000            [26.0000, 26.0000]
+ece                                                        0.0858         0.0267              [0.0556, 0.1159]
+img_size                                                 224.0000         0.0000          [224.0000, 224.0000]
+macro_f1_score                                             0.7155         0.0354              [0.6755, 0.7556]
+mce                                                        0.4422         0.2464              [0.1633, 0.7210]
+
+
+INDIVIDUAL SEED RESULTS
+----------------------------------------------------------------------------------------------------
+
+Seed 042:
+  auc_pr: 0.7158
+  auc_roc: 0.9188
+  brier_score: 0.0615
+  duodenum_normal_f1: 0.9474
+  duodenum_normal_precision: 0.9375
+  duodenum_normal_recall: 0.9574
+  duodenum_normal_support: 47
+  duodenum_polyp_f1: 0.2500
+  duodenum_polyp_precision: 0.3333
+  duodenum_polyp_recall: 0.2000
+  duodenum_polyp_support: 5
+  duodenum_ulcer_f1: 0.8302
+  duodenum_ulcer_precision: 0.8148
+  duodenum_ulcer_recall: 0.8462
+  duodenum_ulcer_support: 26
+  ece: 0.0606
+  img_size: 224
+  macro_f1_score: 0.6759
+  mce: 0.6332
+
+Seed 043:
+  auc_pr: 0.9204
+  auc_roc: 0.9886
+  brier_score: 0.0398
+  duodenum_normal_f1: 0.9895
+  duodenum_normal_precision: 0.9792
+  duodenum_normal_recall: 1.0000
+  duodenum_normal_support: 47
+  duodenum_polyp_f1: 0.3333
+  duodenum_polyp_precision: 1.0000
+  duodenum_polyp_recall: 0.2000
+  duodenum_polyp_support: 5
+  duodenum_ulcer_f1: 0.9091
+  duodenum_ulcer_precision: 0.8621
+  duodenum_ulcer_recall: 0.9615
+  duodenum_ulcer_support: 26
+  ece: 0.1137
+  img_size: 224
+  macro_f1_score: 0.7440
+  mce: 0.5293
+
+Seed 044:
+  auc_pr: 0.8528
+  auc_roc: 0.9851
+  brier_score: 0.0400
+  duodenum_normal_f1: 0.9684
+  duodenum_normal_precision: 0.9583
+  duodenum_normal_recall: 0.9787
+  duodenum_normal_support: 47
+  duodenum_polyp_f1: 0.2857
+  duodenum_polyp_precision: 0.5000
+  duodenum_polyp_recall: 0.2000
+  duodenum_polyp_support: 5
+  duodenum_ulcer_f1: 0.9259
+  duodenum_ulcer_precision: 0.8929
+  duodenum_ulcer_recall: 0.9615
+  duodenum_ulcer_support: 26
+  ece: 0.0830
+  img_size: 224
+  macro_f1_score: 0.7267
+  mce: 0.1640

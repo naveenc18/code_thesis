@@ -1,0 +1,17 @@
+,duodenum_normal,duodenum_polyp,duodenum_ulcer,esophagus_barretts,esophagus_cancer,esophagus_inflammation,esophagus_normal,esophagus_polyp,esophagus_varices,lumen_blood,stomach_cancer,stomach_inflammation,stomach_normal,stomach_polyp,stomach_ulcer,stomach_varices
+duodenum_normal,39,0,0,0,0,0,0,0,0,0,0,2,6,0,0,0
+duodenum_polyp,0,3,0,0,0,0,0,0,0,0,0,0,0,2,0,0
+duodenum_ulcer,1,0,15,0,0,0,0,0,0,4,0,2,0,0,4,0
+esophagus_barretts,0,0,0,23,0,13,4,0,0,0,0,0,2,0,0,0
+esophagus_cancer,0,0,0,1,7,2,0,0,0,0,1,0,0,0,0,0
+esophagus_inflammation,0,0,1,6,0,147,16,0,0,0,0,0,0,0,8,2
+esophagus_normal,0,0,0,22,0,57,201,0,0,0,0,0,7,0,0,0
+esophagus_polyp,0,0,0,0,0,0,0,4,1,0,0,0,0,0,0,0
+esophagus_varices,0,0,0,0,0,0,3,0,32,0,0,0,0,0,0,0
+lumen_blood,0,0,4,0,0,2,0,0,0,44,0,1,4,1,1,1
+stomach_cancer,0,0,2,0,0,0,0,0,0,2,4,1,0,3,4,2
+stomach_inflammation,0,0,0,0,0,0,0,0,0,0,0,40,1,5,2,1
+stomach_normal,9,0,0,0,0,1,1,0,0,1,0,0,2388,1,0,0
+stomach_polyp,1,1,0,0,0,0,0,0,0,1,0,3,10,32,0,3
+stomach_ulcer,0,0,4,0,0,0,0,0,0,0,0,6,1,1,29,1
+stomach_varices,0,0,0,0,0,0,0,0,0,1,0,0,1,0,0,14

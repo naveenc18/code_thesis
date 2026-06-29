@@ -1,0 +1,17 @@
+model: resnet50
+checkpoint: ''
+results_dir: ''
+data_dir: '' 
+class_map: ''
+split: test
+num_classes: 3
+include_index: true
+topk: 2
+fullname: true
+no_console_results: false
+batch_size: 256
+workers: 4
+device: cuda
+compute_calibration: true
+compute_confusion_analysis: true
+compute_clinical_report: true

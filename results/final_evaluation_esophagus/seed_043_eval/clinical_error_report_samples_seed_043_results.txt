@@ -1,0 +1,75 @@
+================================================================================
+CLINICAL ERROR ANALYSIS REPORT
+================================================================================
+Total Classes: 6
+Total Samples: 560
+
+Overall Accuracy: 81.43%
+--------------------------------------------------------------------------------
+
+PER-CLASS PERFORMANCE METRICS:
+--------------------------------------------------------------------------------
+
+Class: esophagus_barretts
+  Sensitivity (Recall):    50.00%  - Detection rate (TP / (TP + FN))
+  Specificity:             97.30%  - Correct rejection rate
+  Precision:               60.00%  - Accuracy when predicting this class
+  False Negatives:            21       - Missed cases (HIGH CLINICAL RISK)
+  False Positives:            14       - Over-detection (unnecessary work)
+  ⚠️  ISSUES: Low sensitivity (50.0%) - missing cases, High FN count (21) - many missed cases, High FP count (14) - over-diagnosis
+
+Class: esophagus_cancer
+  Sensitivity (Recall):    63.64%  - Detection rate (TP / (TP + FN))
+  Specificity:             100.00%  - Correct rejection rate
+  Precision:               100.00%  - Accuracy when predicting this class
+  False Negatives:             4       - Missed cases (HIGH CLINICAL RISK)
+  False Positives:             0       - Over-detection (unnecessary work)
+  ⚠️  ISSUES: Low sensitivity (63.6%) - missing cases
+
+Class: esophagus_inflammation
+  Sensitivity (Recall):    70.00%  - Detection rate (TP / (TP + FN))
+  Specificity:             94.47%  - Correct rejection rate
+  Precision:               85.71%  - Accuracy when predicting this class
+  False Negatives:            54       - Missed cases (HIGH CLINICAL RISK)
+  False Positives:            21       - Over-detection (unnecessary work)
+  ⚠️  ISSUES: Low sensitivity (70.0%) - missing cases, High FN count (54) - many missed cases, High FP count (21) - over-diagnosis
+
+Class: esophagus_polyp
+  Sensitivity (Recall):    80.00%  - Detection rate (TP / (TP + FN))
+  Specificity:             99.82%  - Correct rejection rate
+  Precision:               80.00%  - Accuracy when predicting this class
+  False Negatives:             1       - Missed cases (HIGH CLINICAL RISK)
+  False Positives:             1       - Over-detection (unnecessary work)
+
+Class: esophagus_varices
+  Sensitivity (Recall):    91.43%  - Detection rate (TP / (TP + FN))
+  Specificity:             99.05%  - Correct rejection rate
+  Precision:               86.49%  - Accuracy when predicting this class
+  False Negatives:             3       - Missed cases (HIGH CLINICAL RISK)
+  False Positives:             5       - Over-detection (unnecessary work)
+
+Class: esophagus_normal
+  Sensitivity (Recall):    92.68%  - Detection rate (TP / (TP + FN))
+  Specificity:             76.92%  - Correct rejection rate
+  Precision:               80.85%  - Accuracy when predicting this class
+  False Negatives:            21       - Missed cases (HIGH CLINICAL RISK)
+  False Positives:            63       - Over-detection (unnecessary work)
+  ⚠️  ISSUES: High FN count (21) - many missed cases, High FP count (63) - over-diagnosis
+
+--------------------------------------------------------------------------------
+ERROR DISTRIBUTION ANALYSIS:
+--------------------------------------------------------------------------------
+
+Total False Negatives (missed cases):     104  (50.0% of errors)
+Total False Positives (over-diagnosis):   104  (50.0% of errors)
+Total Classification Errors:             208  (0.4% error rate)
+
+--------------------------------------------------------------------------------
+CLASSES REQUIRING ATTENTION (Lowest Sensitivity):
+--------------------------------------------------------------------------------
+
+  • esophagus_barretts             - Sensitivity: 50.00%, Missed: 21/42
+  • esophagus_cancer               - Sensitivity: 63.64%, Missed: 4/11
+  • esophagus_inflammation         - Sensitivity: 70.00%, Missed: 54/180
+
+================================================================================
