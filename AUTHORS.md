@@ -4,8 +4,9 @@
 
 **Naveen Chandraiah**
 
-Master's Thesis — Deep Learning for Esophago-Gastro-Duodenoscopy (EGD) Image Analysis
-University of Applied Sciences, 2026
+Master's Thesis — A Comparative Study of Deep Learning Approaches for
+Landmark Detection and Multi-Class Disease Classification in
+Gastroscopic Images, 2026
 Contact: naveen.chandraiah@stud-mail.uni-wuerzburg.de / naveennavi077@gmail.com
 
 ## Thesis Supervision
